@@ -1,34 +1,207 @@
 {
- "title":"Still Here | Before migration",
- "duration":135,"viewport":[1440,720],"replayHz":2,"thumb":14,
- "actions":[[0.35,"click","[data-run]"],[45,"click","[data-evidence]"],[64,"click","[data-close]"],[65,"click","[data-fault]"],[78,"click","[data-fault]"],[81,"click","[data-evidence]"],[102,"click","[data-close]"],[119,"click","[data-restart]"],[119.4,"click","[data-run]"]],
- "checks":[2,14,23,32,42,53,68,91,114,134],
- "captions":[
- [0,4,"Twenty wallets qualified last round in this synthetic example."],
- [4,8,"Twenty qualify again. Is it safe to renew the badge?"],
- [8,13,"A visible badge links the same chat account across both rounds."],
- [13,18,"If that member kept one wallet, only one candidate fits both."],
- [18,23,"Still Here pauses the whole batch before anyone requests a proof."],
- [23,27,"No member has to identify their wallet to the room."],
- [27,32,"Now look at a separate group with twenty wallets in common."],
- [32,37,"The second group can renew while the first remains paused."],
- [37,42,"A real Semaphore proof extended one test role in our local run."],
- [42,47,"Its expiry moved from tick one sixty to tick two hundred."],
- [47,53,"Which wallets count as early? We checked OpenFour on BNB Chain."],
- [53,59,"The registry returned Core, but our sample showed no migration."],
- [59,65,"We use simulated balances before migration and again at renewal."],
- [65,71,"Keep those balances and remove just the OpenFour migration event."],
- [71,77,"Even the independent group must wait without that cutoff."],
- [77,82,"Restore the event and the independent group qualifies again."],
- [82,87,"The issuer checked wallet signatures across two test rounds."],
- [87,92,"The role service checked a proof bound to one chat session."],
- [92,97,"Reusing it in another session failed in the local test."],
- [97,102,"You can verify the group proof with the command shown here."],
- [102,108,"Twenty is a policy choice. It cannot guarantee anonymity."],
- [108,114,"Timing and collusion between operators can still reveal a member."],
- [114,119,"Two snapshots alone cannot prove that someone held continuously."],
- [119,125,"A badge can look private today and identify someone tomorrow."],
- [125,130,"Watch the two lists align around a single shared wallet."],
- [130,135,"Try Replay renewal, then remove the OpenFour event yourself."]
- ]
+  "title": "Still Here | Before migration",
+  "duration": 135,
+  "viewport": [
+    1440,
+    720
+  ],
+  "replayHz": 2,
+  "thumb": 14,
+  "actions": [
+    [
+      0.35,
+      "click",
+      "[data-run]"
+    ],
+    [
+      45,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      64,
+      "click",
+      "[data-close]"
+    ],
+    [
+      65,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      78,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      81,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      102,
+      "click",
+      "[data-close]"
+    ],
+    [
+      119,
+      "click",
+      "[data-restart]"
+    ],
+    [
+      119.4,
+      "click",
+      "[data-run]"
+    ],
+    [
+      129,
+      "click",
+      "[data-restart]"
+    ]
+  ],
+  "checks": [
+    2,
+    14,
+    23,
+    32,
+    42,
+    53,
+    68,
+    91,
+    114,
+    134
+  ],
+  "captions": [
+    [
+      0,
+      4,
+      "Twenty wallets qualified last round in this synthetic example."
+    ],
+    [
+      4,
+      8,
+      "Twenty qualify again. Is it safe to renew the badge?"
+    ],
+    [
+      8,
+      13,
+      "A visible badge links the same chat account across both rounds."
+    ],
+    [
+      13,
+      18,
+      "If that member kept one wallet, only one candidate fits both."
+    ],
+    [
+      18,
+      23,
+      "Still Here pauses the whole batch before anyone requests a proof."
+    ],
+    [
+      23,
+      27,
+      "No member has to identify their wallet to the room."
+    ],
+    [
+      27,
+      32,
+      "Now look at a separate group with twenty wallets in common."
+    ],
+    [
+      32,
+      37,
+      "The second group can renew while the first remains paused."
+    ],
+    [
+      37,
+      42,
+      "A real Semaphore proof extended one test role in our local run."
+    ],
+    [
+      42,
+      47,
+      "Its expiry moved from tick one sixty to tick two hundred."
+    ],
+    [
+      47,
+      53,
+      "Which wallets count as early? We checked OpenFour on BNB Chain."
+    ],
+    [
+      53,
+      59,
+      "The registry returned Core, but our sample showed no migration."
+    ],
+    [
+      59,
+      65,
+      "We use simulated balances before migration and again at renewal."
+    ],
+    [
+      65,
+      71,
+      "Keep those balances and remove just the OpenFour migration event."
+    ],
+    [
+      71,
+      77,
+      "Even the independent group must wait without that cutoff."
+    ],
+    [
+      77,
+      82,
+      "Restore the event and the independent group qualifies again."
+    ],
+    [
+      82,
+      87,
+      "The issuer checked wallet signatures across two test rounds."
+    ],
+    [
+      87,
+      92,
+      "The role service checked a proof bound to one chat session."
+    ],
+    [
+      92,
+      97,
+      "Reusing it in another session failed in the local test."
+    ],
+    [
+      97,
+      102,
+      "You can verify the group proof with the command shown here."
+    ],
+    [
+      102,
+      108,
+      "Twenty is a policy choice. It cannot guarantee anonymity."
+    ],
+    [
+      108,
+      114,
+      "Timing and collusion between operators can still reveal a member."
+    ],
+    [
+      114,
+      119,
+      "Two snapshots alone cannot prove that someone held continuously."
+    ],
+    [
+      119,
+      125,
+      "A badge can look private today and identify someone tomorrow."
+    ],
+    [
+      125,
+      130,
+      "Watch the two lists align around a single shared wallet."
+    ],
+    [
+      130,
+      135,
+      "Try Replay renewal, then remove the OpenFour event yourself."
+    ]
+  ],
+  "website": "still-here-kyuminkim.vercel.app"
 }

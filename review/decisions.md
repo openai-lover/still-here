@@ -10,6 +10,9 @@ The first reviewer could mistake one cohort for a manually overridden hold. The 
 | Implementation and security | 15% | 4 | 7 |
 | User experience | 10% | 5 | 7 |
 
-Weighted assessment rose from 45.5 to 65 out of 100 after the local proof, replay checks and separate fault control. These are internal judgments, not official scores. Not tested with users. The largest remaining risk is the absence of a verified standard-token migration. A real eligible group must be measured separately before any operator uses the policy.
+Weighted assessment rose from 45.5 to 65 out of 100 after the local proof, replay checks and separate fault control. These are internal judgments, not official scores. Not tested with users. The largest remaining risk is missing historical state and verified member balances. A real eligible group must be measured separately before any operator uses the policy.
 
 The initial NodeNext type check missed the SDK declaration re-exports. Vite-compatible bundler resolution passed strict type checking. Chrome confirmed that the independent result stays beside the original hold after the transition. The public verification log is summarized in deployments/browser.json.
+
+
+A separate [historical read](https://github.com/openai-lover/still-here/blob/main/evidence/public/sih.json) verified two SIH migration receipts. One standard-tag token yielded a candidate cutoff of 126584518. Historical Registry and holder checks are incomplete. The two rosters remain simulations.

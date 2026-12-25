@@ -1,0 +1,1 @@
+Twenty eligible wallets last round. Twenty this round. Only one in common. Still Here uses simulated OpenFour balances to show when a private badge should pause. Try the two groups at https://still-here-kyuminkim.vercel.app/

@@ -1,0 +1,86 @@
+{
+  "id": "openfour-56-sih",
+  "chain": 56,
+  "observedAt": "2026-12-25T10:49:28.551Z",
+  "finalizedHeight": 141395351,
+  "finalizedHash": "0x5e0aa878bf428ee5c8f2de1e4179ff5f1405b906d9712fc2b54dddf176277d30",
+  "registry": "0x912CEf0C3aE9Ab6eB3Ec87cab69371cFb317Ab94",
+  "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+  "monitor": "0xB10715a584F2AEcF7A6222e41200c1f34401614c",
+  "manager": "0xE1cE0c4f28B2793940200D57e6C488735F47ADaF",
+  "pool": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
+  "observations": [
+    {
+      "token": "0x4b527c9eb6EA4654b068b4050ff9Cb9a5B2e4444",
+      "tag": "0xb52489072136df05",
+      "standardTag": true,
+      "preset": "1778027615722",
+      "vault": "0xA5692F96ADf0e2705BC316fB998576C4e7E3f79c",
+      "migrateModule": "0x3f56388DC17770e502638153c5bc97FACfe8894c",
+      "creation": {
+        "tx": "0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402",
+        "height": 126580587,
+        "hash": "0x81aee1f2e87ae8d8074d11a39cf4699eff1c0f8590db96cd156470e5a9b1108c",
+        "log": 38
+      },
+      "migration": {
+        "tx": "0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06",
+        "height": 126584519,
+        "hash": "0xdce94a767490dc983c2aa85a1e36f1c469ff1683f6c2ffcf5d60978ca79828cc",
+        "log": 50,
+        "version": 2
+      },
+      "historicalRegistry": {
+        "atCreation": "inconclusive",
+        "atMigration": "inconclusive"
+      },
+      "finalizedState": {
+        "phase": 3,
+        "untaxed": true,
+        "poolId": "0x31d246e1611185c51ba6554b8336349050e25bc34fcc3fb29d6461802e587127",
+        "stock": "0x7C8D5502b544dDAf8852Fc46D1174E34876D545C",
+        "hook": "0x7eFDd5Aed2fE1f9193A72DB0e1928dc1D91Cc9DA"
+      },
+      "candidateCutoff": 126584518,
+      "qualification": "Unverified. Requires full archive checks and registration."
+    },
+    {
+      "token": "0xE433b865fFe403Aa017d3A4fFd500b5Af8C6fFff",
+      "tag": "0xc9abd951e4640625",
+      "standardTag": false,
+      "preset": "1778027615733",
+      "vault": "0xdA22ca4724E2f3ED3e6F7A9d0E50CE0D4c3bDD7b",
+      "migrateModule": "0xc244a3Ae41104D06bC0EffB3326c7940C8e62E6f",
+      "creation": {
+        "tx": "0xd1b9bdbd3111d9c95ffbd51c411acafae2d90959e79e3583abe0ee11bd299dd3",
+        "height": 135423260,
+        "hash": "0x2f8b67cf9dfa988b8279d0ae183ae67077446d3b996350c1be21f79ed7b9195d",
+        "log": 27
+      },
+      "migration": {
+        "tx": "0x00c1352bf30ba1f32b53c916e63446a6b03f7f924a080ae2a7cb2b393ebf2030",
+        "height": 135423311,
+        "hash": "0xc46c65825ee3a9c1fdba1d278891ff2a0f7189d89e47dfe67c3bd9c23b6ff0a2",
+        "log": 927,
+        "version": 1
+      },
+      "historicalRegistry": {
+        "atCreation": "inconclusive",
+        "atMigration": "inconclusive"
+      },
+      "finalizedState": {
+        "phase": 3,
+        "untaxed": false,
+        "poolId": "0x9fb8ccad529c44ac077a1bf54a96064df7d2bd58359744e56d65aedca798bfb8",
+        "stock": "0x6a2b0B704650A93F7495d728C3b851A1c5f73172",
+        "hook": "0x7eFDd5Aed2fE1f9193A72DB0e1928dc1D91Cc9DA"
+      },
+      "candidateCutoff": null,
+      "qualification": "Excluded. Nonstandard token tag."
+    }
+  ],
+  "ms": 1789.51475,
+  "scope": "Historical TokenCreated and MigrateExecuted receipts from the address returned by the current registry. The pool, phase and tax reads are at the finalized observation height. No historical balance, enrollment, cohort or badge claim.",
+  "reference": "https://github.com/four-meme-community/openfour-docs/blob/079a45e9c3358c9f357c84f336c7d915c9f0e9fc/docs/mechanisms/4stock-to-bstock-SIH.md",
+  "reproduce": "node server/sih.ts"
+}

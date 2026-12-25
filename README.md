@@ -1,5 +1,7 @@
 # Still Here
 
+[Interactive demo](https://still-here-kyuminkim.vercel.app/) · [English pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/still-here/blob/cacb792cf61c80af66d722e88a7883d57387ba92/server/openfour.ts) · [Release checks](deployments/release.json)
+
 **Twenty eligible wallets twice. Just one in common.** A badge renewed by the same chat account can narrow a candidate set across rounds. Still Here checks the whole batch before a member asks for a proof.
 
 [Open the demo](https://still-here-kyuminkim.vercel.app/) · [Pitch and public links](submission/links.json) · [Pinned OpenFour reader](https://github.com/openai-lover/still-here/blob/e0a61e443bfeceddf96586238d6088b03349fd3b/server/read.ts) · [Local role proof](evidence/public/proof.json)
@@ -16,6 +18,12 @@
 | [Synthetic rosters](fixtures/rounds.ts) | The two active ranges are 1–20 and 20–39. A separate control keeps 1–20 in both rounds. | The dot pattern is invented. The policy floor of 20 is illustrative. |
 | [Local issuer and verifier](server/prove.ts) | 40 wallet signatures across two rounds. One role extended from test tick 160 to 200. Other sessions, old challenges and duplicate use failed. | Random test wallets and local SQLite stores. No external chat privileges. |
 | [Isolated Chrome](evidence/public/device.json) | The browser created an SDK proof in a separate replay. Of two concurrent submissions, one succeeded. The role expired at 200. | An in-memory prior roster and local intercepted origins. No production operator separation tested. |
+
+## Historical OpenFour receipt check
+
+Our original 9,000-block sample contained no migration. In a separate historical search we verified two SIH pool migrations against BSC 56 receipts. [The standard-tag creation](https://bscscan.com/tx/0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402) occurred at block 126580587. Its [migration](https://bscscan.com/tx/0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06) occurred at block 126584519, log 50. The candidate cutoff is 126584518. The other token failed the standard-tag rule. The historical Registry calls were inconclusive. No historical member balances or live qualification have been established.
+
+The two SIH cases are separate from the illustrated rosters. The public site and video describe the original window only. Run `node server/sih.ts` after installation to repeat the read. [Results](evidence/public/sih.json) · [Read-only verifier](server/sih.ts).
 
 ## Run the checks
 
@@ -65,3 +73,9 @@ The issuer checks a signature over the domain, policy, chain, token, round, expi
 The attack model assumes linkable badges and an unchanged wallet. It cannot establish continuous ownership or identify a human. Account transfer, copied secrets, collusion, timing and outside knowledge remain risks. Missing history pauses the batch. Two consecutive holds stop new issuance. Reconstruct every linkable round before reconsidering a hold. A previously small intersection cannot grow when another round is added. Only an independent, unlinkable cohort can start fresh. Existing roles expire as announced.
 
 **Rights and credits.** KYUMIN KIM, with Codex assistance on engineering, tests, graphics, English copy and video preparation. See [prior work](PREEXISTING.md). Original project material is provided for review. No separate open-source license has been granted for that material. Dependencies retain their licenses, including [Semaphore](https://github.com/semaphore-protocol/semaphore) and [viem](https://github.com/wevm/viem) under MIT. The UI uses original geometry and installed fonts.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

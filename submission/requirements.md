@@ -17,3 +17,12 @@ Use the linked HackQuest brief for the selected partner. The following checks co
 ## Current evidence
 
 The [builder guide](https://app.notion.com/p/OpenFour-Builder-Guide-41c82432581b808f939ec82bfda3b890) and partner form are separate from final HackQuest acceptance. The role policy and real local SDK proof are reproducible. The measured Core read lacks a migration. No successful real eligibility or separate partner submission is claimed. Confirm simulation eligibility, deadlines, attribution and licenses in the final form before submission.
+
+## Publication check
+
+[Source](https://github.com/openai-lover/still-here) · [Demo](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
+
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.
+
+
+A separate [historical read](https://github.com/openai-lover/still-here/blob/main/evidence/public/sih.json) verified two SIH migration receipts. One standard-tag token yielded a candidate cutoff of 126584518. Historical Registry and holder checks are incomplete. The two rosters remain simulations.

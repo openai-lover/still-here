@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "cacb792cf61c80af66d722e88a7883d57387ba92",
+  "repository": "https://github.com/openai-lover/still-here",
+  "website": "https://still-here-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:46:13.661000+00:00",
+  "deploymentId": "dpl_4iYvgKzsxkdCyG2aEb23DEvKJFrC",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "still-here",
+    "url": "https://still-here-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:46:53.778Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; media-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+        "title": "Still Here · Before migration",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Still Here Before migration Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 ∩ Two rounds meet the minimum. Each dot marks a wallet eligible before migration and at renewal. OpenFour sets the cutoff Check the same wallet at the end of the block before migration and again at renewal. Next step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "overflowAt": [],
+        "middle": "Still Here Before migration Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Pause Last round 20 This round 20 ∩ 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. OpenFour sets the cutoff Check the same wallet at the end of the block before migration and again at renewal. Next step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "final": "Still Here Before migration Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 ∩ 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. Independent group · 1 local renewal Semaphore proof verified. Test expiry moved from tick 160 to 200. First step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "changed": true,
+        "evidence": "Evidence Close Recorded · BSC 56 · 2026-12-25T10:26:31 UTC The registry returned Core 0xebe7b6C1…5e27f3. Blocks 141383286–141392285 contained 1 TokenCreated event and 0 migrations. Mainnet eligibility remains unverified. Illustration · OpenFour cutoff We require MigrateExecuted from Core. Balances at the end of block B−1 exclude buyers in B. Remove the event or break history and the batch waits. Two consecutive holds freeze new issuance. Local replay · Semaphore 4.14.5 The issuer checked 40 test registrations across two rounds. A separate role database accepted a session-bound proof in an independent 20-member group. A replay was rejected. One run took 260.9 ms to prove and 7.0 ms to verify and update. No public chat roles changed. Recheck locally with npm run verify:case. The issuer sees wallets. The role service sees chat sessions. Collusion can link them.",
+        "evidenceOpened": true,
+        "fault": "Still Here Before migration Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 ∩ 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. Migration unverified Same balances. Without a Core migration, even the control group must wait. First step Restart Restore OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:46:55.614Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; media-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+        "title": "Still Here · Before migration",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Still Here Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 Two rounds meet the minimum. Each dot marks a wallet eligible before migration and at renewal. OpenFour sets the cutoff Check the same wallet at the end of the block before migration and again at renewal. Next step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "overflowAt": [],
+        "middle": "Still Here Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Pause Last round 20 This round 20 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. OpenFour sets the cutoff Check the same wallet at the end of the block before migration and again at renewal. Next step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "final": "Still Here Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. Independent group · 1 local renewal Semaphore proof verified. Test expiry moved from tick 160 to 200. First step Restart Remove OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "changed": true,
+        "evidence": "Evidence Close Recorded · BSC 56 · 2026-12-25T10:26:31 UTC The registry returned Core 0xebe7b6C1…5e27f3. Blocks 141383286–141392285 contained 1 TokenCreated event and 0 migrations. Mainnet eligibility remains unverified. Illustration · OpenFour cutoff We require MigrateExecuted from Core. Balances at the end of block B−1 exclude buyers in B. Remove the event or break history and the batch waits. Two consecutive holds freeze new issuance. Local replay · Semaphore 4.14.5 The issuer checked 40 test registrations across two rounds. A separate role database accepted a session-bound proof in an independent 20-member group. A replay was rejected. One run took 260.9 ms to prove and 7.0 ms to verify and update. No public chat roles changed. Recheck locally with npm run verify:case. The issuer sees wallets. The role service sees chat sessions. Collusion can link them.",
+        "evidenceOpened": true,
+        "fault": "Still Here Inspect evidence Illustration with 39 synthetic wallets Is the next badge still private? Replay renewal Last round 20 This round 20 1 wallet in both rounds Batch paused · 0 proofs requested A linked chat badge would point to just one wallet. Existing roles expire on schedule. Migration unverified Same balances. Without a Core migration, even the control group must wait. First step Restart Restore OpenFour event A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://still-here-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:46:56.768Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 6341016,
+      "expectedDuration": 135,
+      "localSha256": "04bb2702289ffbab03b3c1ac4904cb28b0e76ee37a653c2c2a13e49c294e295e",
+      "remoteSha256": "04bb2702289ffbab03b3c1ac4904cb28b0e76ee37a653c2c2a13e49c294e295e",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 3012,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}

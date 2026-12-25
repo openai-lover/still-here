@@ -1,1 +1,7 @@
-{"codebase":null,"app":null,"xPost":null,"video":null}
+{
+  "codebase": "https://github.com/openai-lover/still-here",
+  "app": "https://still-here-kyuminkim.vercel.app/",
+  "xPost": null,
+  "video": "https://still-here-kyuminkim.vercel.app/pitch.mp4",
+  "partnerForm": "https://forms.gle/PHLkDp7UPaMd7tog8"
+}

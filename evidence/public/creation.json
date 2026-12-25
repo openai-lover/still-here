@@ -1,0 +1,21 @@
+{
+  "case": "openfour-56-creation",
+  "chain": 56,
+  "observedAt": "2026-12-25T10:41:02.893Z",
+  "tx": "0xab2a8b8f68ef32344bf8879774cef61ce5dc40357bfd3889170d986b22ba85a6",
+  "block": 134673490,
+  "hash": "0x43931ae1bc76f737c6c067c0cfe14887074dc344c48f70ae488c3fb7c368e6a1",
+  "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+  "token": "0x674C78925Ae825926E30BD61894B81bAB3F04444",
+  "vault": "0xa9255458342d170E8CC1c2674b8F1a3850E36455",
+  "tokenModule": "0x66480Be365224Ac9Eb1C022d205c8E9FAaaa20eD",
+  "preset": "1778027615722",
+  "migrateModule": "0xc7Ff12D2A29af047FF33ba1eB5CbC30e07E42f4A",
+  "tag": "token.standard",
+  "finalizedHeight": 141394229,
+  "finalizedHash": "0x340df3e875e8b0449070e857580832e5aa5ccb5660c0b3798cc4cecebe3f4a7f",
+  "phase": 1,
+  "historicalRegistry": "inconclusive",
+  "ms": 1862.8569579999998,
+  "scope": "Creation and current vault phase only. No verified migration, membership or transfer history."
+}

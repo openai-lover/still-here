@@ -25,13 +25,15 @@
     "node server/bench.ts",
     "node server/read.ts",
     "node server/prove.ts",
-    "node server/device.ts"
+    "node server/device.ts",
+    "node server/creation.ts"
   ],
   "records": [
     "chain.json",
     "proof.json",
     "device.json",
-    "performance.json"
+    "performance.json",
+    "creation.json"
   ],
   "missing": "No standard-token migration reconciled. The synthetic roster cannot establish real membership."
 }

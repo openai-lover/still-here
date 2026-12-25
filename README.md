@@ -37,6 +37,7 @@ node server/bench.ts
 node server/prove.ts
 node server/device.ts
 node server/read.ts
+node server/creation.ts
 ```
 
 The prover uses the official Semaphore SDK 4.14.5 and downloads its selected depth-five artifacts on first use. Run it before the browser lab. The latter pins both artifact SHA-256 values and serves them to an isolated test page. The device test uses a fresh browser identity. It sends its commitment and proof to the local harness. It never requires a user's wallet. The public page makes no calls to either service. Its 37-second sequence is an edited replay.
@@ -44,6 +45,8 @@ The prover uses the official Semaphore SDK 4.14.5 and downloads its selected dep
 One local run measured 260.9 ms to prove in Node and 7.0 ms for verification plus role update. The separate Chrome proof and challenge took 729.5 ms. [Raw local timings](evidence/public/performance.json) show 30 warmed batches of 1,000 synthetic decisions, median 7.19 ms and p95 10.62 ms with no failed batches. These measurements say nothing about RPC reliability.
 
 ## OpenFour and history
+
+A separate historical check found [a standard-token creation transaction](https://bscscan.com/tx/0xab2a8b8f68ef32344bf8879774cef61ce5dc40357bfd3889170d986b22ba85a6) at block 134673490. The canonical receipt and its module fields were checked against the address returned by the current registry. Its vault was in phase 1 (Trading) at finalized block 141394229. The [record](evidence/public/creation.json) therefore provides no migration cutoff. Historical registry state at creation could not be re-read. The reader uses BSC_RPC for finalized state and ARCHIVE_RPC for the receipt and block.
 
 The [integration guide](https://github.com/four-meme-community/openfour-docs/blob/079a45e9c3358c9f357c84f336c7d915c9f0e9fc/docs/integration-guide.md), [lifecycle](https://github.com/four-meme-community/openfour-docs/blob/079a45e9c3358c9f357c84f336c7d915c9f0e9fc/docs/developer-guide.md) and [Core interface](https://github.com/four-meme-community/openfour-docs/blob/079a45e9c3358c9f357c84f336c7d915c9f0e9fc/contracts/interfaces/IOpenFourCore.sol) pin the registry, event types and phase. The registry at [0x912C…Ab94](https://bscscan.com/address/0x912CEf0C3aE9Ab6eB3Ec87cab69371cFb317Ab94) returned [0xebe7…27f3](https://bscscan.com/address/0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3). Matching proxy bytecode alone cannot attest to identical implementations.
 

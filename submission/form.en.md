@@ -45,9 +45,9 @@ Choose Replay renewal. Compare the two synthetic groups and remove the migration
 
 The contribution is a pre-request batch policy with signed enrollment, scoped verification, duplicate protection and expiry. Timing and operator collusion remain risks. The code and limitations are documented in the repository. Codex assisted with development, testing, English copy and media. Original work is available for judging with dependency licenses preserved.
 
-## Partner form preparation
+## Partner form record
 
-The product is a privacy check for repeat role renewals. The remaining challenge is reliable access to historical data for repeatable independent checks. Useful support would be an official reference transaction and confirmation of the rules for labeled simulations. Personal details are excluded from this public record.
+The saved response marked hackathon participation as Yes and selected exploration for the product category. The description explains the read-only OpenFour checks and synthetic rosters. The product is a privacy check for repeat role renewals. The remaining challenge is reliable access to historical data for repeatable independent checks. Useful support would be an official reference transaction and confirmation of the rules for labeled simulations. Personal details are excluded from this public record.
 
 ## Review links
 

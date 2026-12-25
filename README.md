@@ -84,6 +84,12 @@ The attack model assumes linkable badges and an unchanged wallet. It cannot esta
 
 **Rights and credits.** KYUMIN KIM, with Codex assistance on engineering, tests, graphics, English copy and video preparation. See [prior work](PREEXISTING.md). Original project material is provided for review. No separate open-source license has been granted for that material. Dependencies retain their licenses, including [Semaphore](https://github.com/semaphore-protocol/semaphore) and [viem](https://github.com/wevm/viem) under MIT. The UI uses original geometry and installed fonts.
 
+## Next milestone
+
+Reproduce the [historical migration](evidence/public/archive.md) with two independent archival providers at the same heights. Require identical transfer counts, supply checks and aggregate overlap after exclusions. A missing block or inconsistent result must stop the test. Keep addresses and small groups out of the public record. This is a planned test. Neither the demonstration nor the archival check issues a live role.
+
+[Licensing and attribution](LICENSE.md) · [Architecture and reproduction steps](#reproducibility)
+
 ## Reproducibility
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)

@@ -1,0 +1,21 @@
+{
+  "id": "openfour-56-recent",
+  "environment": "BSC mainnet",
+  "chain": 56,
+  "observedAt": "2026-12-25T10:26:31.277Z",
+  "from": 141383286,
+  "through": 141392285,
+  "hash": "0x9978ebfcad67a354c5c0e9f37d2e7dad97e14a10055483141d29c0907d1e4adc",
+  "registry": "0x912CEf0C3aE9Ab6eB3Ec87cab69371cFb317Ab94",
+  "registryCodeHash": "0x124781bc5ba986358f7155287ed3f102fefa10955f1665d795d6c5b5f3cb53f8",
+  "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+  "coreCodeHash": "0x124781bc5ba986358f7155287ed3f102fefa10955f1665d795d6c5b5f3cb53f8",
+  "created": 1,
+  "standard": 0,
+  "migrations": 0,
+  "sampleCreated": null,
+  "sampleMigration": null,
+  "ms": 4597.3452910000005,
+  "reproduce": "node server/read.ts",
+  "scope": "Finalized window only. Does not establish eligibility."
+}

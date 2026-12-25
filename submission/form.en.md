@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
 
 Project — Still Here
 
@@ -18,9 +18,19 @@ Video pitch URL — https://still-here-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Four.meme
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying. The OpenFour Builder Form returned a response confirmation.
+[Still Here](https://www.hackquest.io/ko/projects/Still-Here) received a success message for the Four.meme track of BNB Privacy Hackathon at 12:15 UTC on 25 December 2026. The dashboard listed the submission. We reopened the saved form at 12:16 UTC and verified both track selections and all four URLs. This confirms submission only. Prize eligibility is unconfirmed. The OpenFour Builder Form returned a response confirmation.
 
 A separate archive run checked the standard-tag migration at block 126584519. Reconstructed balances from 3,798 transfers matched two historical snapshots. A new full replay stopped on HTTP 529. A separate check reconfirmed the phase change. Role enrollment and both rosters remain synthetic. [Archive evidence](../evidence/public/archive.md).
+
+## Saved project profile
+
+Each round had twenty eligible wallets. How many did both rounds share? Still Here checks the overlap before asking a member to renew a private badge.
+
+OpenFour migration determines the cutoff. Even when both groups look large, reissuing a public badge can narrow eligibility to one wallet. Compare a one-wallet intersection with an independent control. The operator stops the first case before anyone sends a proof. Enrollment, groups and badge decisions are synthetic.
+
+A historical BSC check found migration at block 126584519. Replaying 3,798 transfers matched balances at two heights. One full retry stopped at HTTP 529. A separate boundary check reconfirmed the migration. The video covers an earlier window with zero migrations. Semaphore verification was local. No live role was issued.
+
+KYUMIN KIM is the solo builder of Still Here. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 ## Supporting project description
 

@@ -5,6 +5,7 @@
   "video": "https://still-here-kyuminkim.vercel.app/pitch.mp4",
   "partnerForm": "https://forms.gle/PHLkDp7UPaMd7tog8",
   "event": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
-  "submissionStatus": "BLOCKED",
-  "partnerSubmitted": true
+  "submissionStatus": "SUBMITTED",
+  "partnerSubmitted": true,
+  "project": "https://www.hackquest.io/ko/projects/Still-Here"
 }

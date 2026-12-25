@@ -1,0 +1,15 @@
+{
+  "case": "club-browser-150",
+  "observedAt": "2026-12-25T10:36:04.085Z",
+  "browserVersion": "159.0.8154.113",
+  "scope": "In-browser proof with a synthetic prior roster. Local temporary test profile, network intercepted.",
+  "members": 20,
+  "proofAndChallengeMs": 729.4731670000001,
+  "pairedVerificationMs": 711.7122079999999,
+  "parallelOutcomes": [
+    "fulfilled",
+    "rejected"
+  ],
+  "activeBeforeExpiry": 1,
+  "activeAtExpiry": 0
+}

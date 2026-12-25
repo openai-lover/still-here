@@ -13,3 +13,7 @@ The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful
 Use the linked HackQuest brief for the selected partner. The following checks concern public requirements, not integration results.
 
 - Four.meme requires attribution and licensing, reproducible implementation, disclosure of simulations and prior work, privacy limits, risks, architecture, tests, future steps, and a two-to-three-minute demo. Direct OpenFour integration is encouraged. Labelled simulation eligibility and partner timing remain provisional. The [separate public form](https://forms.gle/PHLkDp7UPaMd7tog8) opened as OpenFour Builder Form. It asks for email, team and contact handle, intended product, a short idea, participation status, obstacles and desired support. It was read only. Completion and whether it is mandatory remain unverified.
+
+## Current evidence
+
+The [builder guide](https://app.notion.com/p/OpenFour-Builder-Guide-41c82432581b808f939ec82bfda3b890) and partner form are separate from final HackQuest acceptance. The role policy and real local SDK proof are reproducible. The measured Core read lacks a migration. No successful real eligibility or separate partner submission is claimed. Confirm simulation eligibility, deadlines, attribution and licenses in the final form before submission.

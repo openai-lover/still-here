@@ -1,0 +1,37 @@
+{
+  "case": "still-here-20261225",
+  "sourceRevision": "e0a61e443bfeceddf96586238d6088b03349fd3b",
+  "network": "BNB Smart Chain 56",
+  "operator": "KYUMIN KIM",
+  "environment": "Static synthetic replay, separate local and public read checks",
+  "node": "v25.9.0",
+  "build": [
+    {
+      "file": "index.html",
+      "sha256": "b7dc36e05a7b229a4e1e7f3ee9b169d473dc904ff33dabc516cad69bfe5beb77"
+    },
+    {
+      "file": "assets/index-CtnGjZhd.css",
+      "sha256": "cf9726423033ede48f282d72da355e6297af5357fec4e6f9cc1676d5ecca8a49"
+    },
+    {
+      "file": "assets/index-DX-uEJ9Y.js",
+      "sha256": "2c8b2bd17fa2924651b173db97000ff06bbbe46b5a10550d840e27e0c7b0f2fa"
+    }
+  ],
+  "commands": [
+    "npm run verify:case",
+    "npm test",
+    "node server/bench.ts",
+    "node server/read.ts",
+    "node server/prove.ts",
+    "node server/device.ts"
+  ],
+  "records": [
+    "chain.json",
+    "proof.json",
+    "device.json",
+    "performance.json"
+  ],
+  "missing": "No standard-token migration reconciled. The synthetic roster cannot establish real membership."
+}

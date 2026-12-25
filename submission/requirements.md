@@ -1,3 +1,15 @@
+# Account check · BLOCKED
+
+2026-12-25 UTC · [Website](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420189176783206) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying. The OpenFour Builder Form returned a response confirmation.
+
+A separate archive run checked the standard-tag migration at block 126584519. Reconstructed balances from 3,798 transfers matched two historical snapshots. A new full replay stopped on HTTP 529. A separate check reconfirmed the phase change. Role enrollment and both rosters remain synthetic. [Archive evidence](../evidence/public/archive.md).
+
+[Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
+
+## Earlier event and technical review
+
 # Public event checks
 
 Read on 2026-12-25 at 10:20 UTC. This record covers published rules only. Account status, dashboard notices, required form fields beyond public instructions and any actual receipts require separate confirmation.
@@ -16,13 +28,10 @@ Use the linked HackQuest brief for the selected partner. The following checks co
 
 ## Current evidence
 
-The [builder guide](https://app.notion.com/p/OpenFour-Builder-Guide-41c82432581b808f939ec82bfda3b890) and partner form are separate from final HackQuest acceptance. The role policy and real local SDK proof are reproducible. The measured Core read lacks a migration. No successful real eligibility or separate partner submission is claimed. Confirm simulation eligibility, deadlines, attribution and licenses in the final form before submission.
+The [builder guide](https://app.notion.com/p/OpenFour-Builder-Guide-41c82432581b808f939ec82bfda3b890) and partner form are separate from final HackQuest acceptance. The role policy and real local SDK proof are reproducible. The measured Core read lacks a migration. No real eligibility determination is claimed. Confirm simulation eligibility, deadlines, attribution and licenses in the final form before submission.
 
 ## Publication check
 
 [Source](https://github.com/openai-lover/still-here) · [Demo](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
 
-Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.
-
-
-A separate [historical read](https://github.com/openai-lover/still-here/blob/main/evidence/public/sih.json) verified two SIH migration receipts. One standard-tag token yielded a candidate cutoff of 126584518. Historical Registry and holder checks are incomplete. The two rosters remain simulations.
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. See the dated submission record above for the current status.

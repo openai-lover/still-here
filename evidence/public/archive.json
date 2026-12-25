@@ -1,0 +1,46 @@
+{
+  "chain": 56,
+  "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+  "token": "0x4b527c9eb6EA4654b068b4050ff9Cb9a5B2e4444",
+  "creation": "0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402",
+  "migration": "0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06",
+  "heights": [
+    126580587,
+    126584518,
+    126584519,
+    126585719
+  ],
+  "hashes": [
+    "0x81aee1f2e87ae8d8074d11a39cf4699eff1c0f8590db96cd156470e5a9b1108c",
+    "0x214935373167d7edee91c3bffb9f4b54c19c8d67d41a7eb0347fd77ea6852aac",
+    "0xdce94a767490dc983c2aa85a1e36f1c469ff1683f6c2ffcf5d60978ca79828cc",
+    "0x881625f1d228e09aaa2314ddc5f35b149bfda0dbea42d72c7ee8e17df61369b0"
+  ],
+  "phases": [
+    1,
+    3
+  ],
+  "historicalRegistry": "matched at A and B",
+  "finalizedHeight": 141398095,
+  "observedAt": "2026-12-25T11:10:06.093Z",
+  "boundaryMs": 3717.876167,
+  "indexMs": 869.2996249999997,
+  "cuts": [
+    {
+      "height": 126584518,
+      "totalSupplyBaseUnits": "1000000000000000000000000000",
+      "indexedBalances": "matched",
+      "cumulativeTransfers": 2885
+    },
+    {
+      "height": 126585719,
+      "totalSupplyBaseUnits": "1000000000000000000000000000",
+      "indexedBalances": "matched",
+      "cumulativeTransfers": 3798
+    }
+  ],
+  "portal": "https://portal.sqd.dev/datasets/binance-mainnet/finalized-stream",
+  "ms": 21671.761417,
+  "scope": "Historical phase and token balances only. Third-party Transfer index reconciled to the archive at both cuts. No enrollment, identity, eligibility or role decision.",
+  "reproduce": "node server/archive.ts"
+}

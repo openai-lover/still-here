@@ -19,11 +19,17 @@
 | [Local issuer and verifier](server/prove.ts) | 40 wallet signatures across two rounds. One role extended from test tick 160 to 200. Other sessions, old challenges and duplicate use failed. | Random test wallets and local SQLite stores. No external chat privileges. |
 | [Isolated Chrome](evidence/public/device.json) | The browser created an SDK proof in a separate replay. Of two concurrent submissions, one succeeded. The role expired at 200. | An in-memory prior roster and local intercepted origins. No production operator separation tested. |
 
-## Historical OpenFour receipt check
+## What changed after the video sample
 
-Our original 9,000-block sample contained no migration. In a separate historical search we verified two SIH pool migrations against BSC 56 receipts. [The standard-tag creation](https://bscscan.com/tx/0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402) occurred at block 126580587. Its [migration](https://bscscan.com/tx/0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06) occurred at block 126584519, log 50. The candidate cutoff is 126584518. The other token failed the standard-tag rule. The historical Registry calls were inconclusive. No historical member balances or live qualification have been established.
+At 00:53 the [pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) describes a [9,000-block window](evidence/public/chain.json) with zero migrations. The public replay uses simulated rosters. A **later archive check** found a migration at an earlier block, outside that window. The demonstration and the mainnet evidence are separate cases.
 
-The two SIH cases are separate from the illustrated rosters. The public site and video describe the original window only. Run `node server/sih.ts` after installation to repeat the read. [Results](evidence/public/sih.json) · [Read-only verifier](server/sih.ts).
+1. The [first historical search](evidence/public/sih.json) confirmed two SIH migration receipts. One asset had a nonstandard tag and was excluded. That run could not read the historical Registry.
+2. The [archive reader](server/archive.ts) recovered the Registry at the standard token's [creation](https://bscscan.com/tx/0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402) and [migration](https://bscscan.com/tx/0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06). Both returned the event emitter. The vault was Trading at block **126584518** and Migrated at block **126584519**, where Core emitted MigrateExecuted at log 50.
+3. The reader replayed 3,798 indexed transfers. The reconstructed supply and every indexed balance agreed with the archive at 126584518 and 126585719. The comparison point was fixed at 1,200 blocks after migration. The [saved run](evidence/public/archive.json) took 21.67 seconds including deliberate pacing.
+
+A [repeat attempt](evidence/public/archive-rerun.json) stopped when the index returned HTTP 529. To check the event without that index, run `node server/archive.ts --boundary-only`. The [independent boundary check](evidence/public/boundary.json) reproduced both phase values and all four block hashes. It skips balance checks.
+
+The archive report contains no individual balances or member identifiers. Real registration, membership eligibility and live badge issuance remain unverified. Read the [method and limitations](evidence/public/archive.md) before interpreting the two snapshots.
 
 ## Run the checks
 
@@ -46,7 +52,11 @@ node server/prove.ts
 node server/device.ts
 node server/read.ts
 node server/creation.ts
+node server/sih.ts
+node server/archive.ts
 ```
+
+The three historical commands examine different records. The creation reader checks one token that was still trading. The SIH reader checks two migration receipts. The archive reader reconciles the standard SIH case. They need public network access and can return inconclusive when a provider is unavailable. The offline tests check event order, cutoffs, tampering and saved record consistency.
 
 The prover uses the official Semaphore SDK 4.14.5 and downloads its selected depth-five artifacts on first use. Run it before the browser lab. The latter pins both artifact SHA-256 values and serves them to an isolated test page. The device test uses a fresh browser identity. It sends its commitment and proof to the local harness. It never requires a user's wallet. The public page makes no calls to either service. Its 37-second sequence is an edited replay.
 
@@ -64,7 +74,7 @@ Set BSC_RPC to a trusted archival HTTPS endpoint. The discovery utilities `node 
 node server/snapshot.ts --chain 56 --token "$TOKEN" --creation "$CREATE_TX" --migration "$MOVE_TX" --height "$HEIGHT" --minimum "$UNITS"
 ```
 
-The reader checks the registry at both events, module agreement, phase, successful receipts and canonical hashes. It replays Transfer logs from token creation through B−1, then to the renewal height. Purchases within migration block B do not count. It checks mint, burn, supply and every indexed balance. It excludes protocol addresses and contracts with deployed bytecode. A nonstandard token, missing history or changed Core needs a separate review. It suppresses small counts and their digests. No public query endpoint is provided. The historical reader has not completed a live migration case. The event supplies the boundary even when no sale-close signal exists. The intersection policy is reusable outside this ecosystem.
+The reader checks the registry at both events, module agreement, phase, successful receipts and canonical hashes. It replays Transfer logs from token creation through B−1, then to the renewal height. Purchases within migration block B do not count. It checks mint, burn, supply and every indexed balance. It excludes protocol addresses and contracts with deployed bytecode. A nonstandard token, missing history or changed Core needs a separate review. It suppresses small counts and their digests. No public query endpoint is provided. This separate configurable reader adds exclusions and a threshold to the balance comparison. Its full candidate calculation has not been verified on a live case. The event supplies the boundary even when no sale-close signal exists. The intersection policy is reusable outside this ecosystem.
 
 ## Trust and operation
 

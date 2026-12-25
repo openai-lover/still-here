@@ -35,5 +35,20 @@
     "performance.json",
     "creation.json"
   ],
-  "missing": "No standard-token migration reconciled. The synthetic roster cannot establish real membership."
+  "missing": "The original video sample did not contain a migration. The synthetic roster cannot establish real membership.",
+  "recordScope": "The source revision and web build hashes describe the original demo. Later evidence is listed separately.",
+  "followUp": {
+    "records": [
+      "sih.json",
+      "archive.json",
+      "boundary.json",
+      "archive-rerun.json"
+    ],
+    "commands": [
+      "node server/sih.ts",
+      "node server/archive.ts",
+      "node server/archive.ts --boundary-only"
+    ],
+    "scope": "Later archive checks reconciled one standard-tag migration and balances at two fixed heights. Live member registration, exclusions and eligibility remain unverified."
+  }
 }

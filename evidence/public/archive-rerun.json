@@ -1,0 +1,7 @@
+{
+  "observedAt": "2026-12-25T11:18:58.717Z",
+  "result": "inconclusive",
+  "step": "index HTTP 529",
+  "reason": "read unavailable",
+  "scope": "Independent rerun of node server/archive.ts stopped before balance reconciliation."
+}

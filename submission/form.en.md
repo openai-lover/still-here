@@ -1,5 +1,29 @@
 # Still Here
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+
+Project — Still Here
+
+Prize track — Four.meme
+
+Codebase URL — https://github.com/openai-lover/still-here
+
+App website URL — https://still-here-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136420189176783206
+
+Video pitch URL — https://still-here-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Four.meme
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying. The OpenFour Builder Form returned a response confirmation.
+
+A separate archive run checked the standard-tag migration at block 126584519. Reconstructed balances from 3,798 transfers matched two historical snapshots. A new full replay stopped on HTTP 529. A separate check reconfirmed the phase change. Role enrollment and both rosters remain synthetic. [Archive evidence](../evidence/public/archive.md).
+
+## Supporting project description
+
 Four.meme · Private Moves, Public Memes  
 KYUMIN KIM · Solo project
 
@@ -13,13 +37,10 @@ The contribution is a pre-request batch policy with signed enrollment, scoped ve
 
 ## Partner form preparation
 
-The product is a privacy check for repeat role renewals. The remaining challenge is reconciling a standard-tag migration against historical Registry and balance data. Useful support would be an official reference transaction and confirmation of the rules for labeled simulations. Contact details, registration and partner submission are unconfirmed.
+The product is a privacy check for repeat role renewals. The remaining challenge is reliable access to historical data for repeatable independent checks. Useful support would be an official reference transaction and confirmation of the rules for labeled simulations. Personal details are excluded from this public record.
 
 ## Review links
 
 [Website](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/still-here) · [Verification](https://github.com/openai-lover/still-here/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
-
-
-A separate [historical read](https://github.com/openai-lover/still-here/blob/main/evidence/public/sih.json) verified two SIH migration receipts. One standard-tag token yielded a candidate cutoff of 126584518. Historical Registry and holder checks are incomplete. The two rosters remain simulations.
+OpenAI tools assisted with implementation and media.

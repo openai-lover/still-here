@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · Still Here
 
-Latest verified public revision [cacb792cf6](https://github.com/openai-lover/still-here/commit/cacb792cf61c80af66d722e88a7883d57387ba92) · [App](https://still-here-kyuminkim.vercel.app/) · [Video](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Four.meme · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420189176783206) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying. The OpenFour Builder Form returned a response confirmation.
+
+A separate archive run checked the standard-tag migration at block 126584519. Reconstructed balances from 3,798 transfers matched two historical snapshots. A new full replay stopped on HTTP 529. A separate check reconfirmed the phase change. Role enrollment and both rosters remain synthetic. [Archive evidence](../evidence/public/archive.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 2026-12-25 10:36 UTC. Public read-only application checked on desktop and mobile. BSC 56 read only. The final submission window listed by BNB ends 2027-01-15 23:59 UTC. No verified submission receipt.
 

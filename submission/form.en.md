@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/still-here
 
 App website URL — https://still-here-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136420189176783206
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671472202694969
 
 Video pitch URL — https://still-here-kyuminkim.vercel.app/pitch.mp4
 

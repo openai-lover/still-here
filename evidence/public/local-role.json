@@ -1,0 +1,28 @@
+{
+  "measuredAt": "2026-12-26T08:52:03.413Z",
+  "scope": "Local SQLite test only. Reconstructed synthetic challenge and stored proof. No chat service.",
+  "eventBlock": 126584519,
+  "round": 126585719,
+  "requests": [
+    0,
+    1,
+    0
+  ],
+  "updates": 1,
+  "rejected": [
+    "wrong session",
+    "consumed challenge",
+    "duplicate nullifier with restored challenge",
+    "expired round"
+  ],
+  "offsets": [
+    11,
+    99,
+    100
+  ],
+  "active": [
+    1,
+    1,
+    0
+  ]
+}

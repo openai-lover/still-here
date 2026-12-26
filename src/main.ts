@@ -68,22 +68,26 @@ verify.onclick=async()=>{
  pause();paint();selectPanel(true)
  const result=q('[data-verify-result]'),progress=q('#progress')
  result.replaceChildren()
+ delete result.dataset.state
  progress.textContent='Checking the saved archive and Semaphore proof on this device…'
  verify.disabled=true
  dialog.showModal()
  try{
   const {check}=await import('./recheck.ts')
-  const {source,results}=await check()
+  const {source,results,cuts,roles}=await check()
   progress.textContent=''
   const titles=['One in common','All 20 in common','Same 20, no event']
   const descriptions=['Batch paused','Proof verified','Cutoff unknown']
   result.innerHTML=`<p class="anchor">BSC 56 · Saved migration at block <a target="_blank" rel="noreferrer" href="https://bscscan.com/tx/${source.tx}">${source.B}</a></p>
+  <div class="cuts" data-vault-cuts>${cuts.map((cut,i)=>`<div title="Block ${cut.height}"><span>${['Before · −1','+600 blocks','+1,200 blocks'][i]}</span><b>${cut.share}%</b><small>in vault · phase ${cut.phase}</small></div>`).join('')}</div>
   <h3>Who gets asked for proof?</h3>
   <div class="lanes">${results.map((r,i)=>`<div><span>${titles[i]}</span><strong>${r.requests}</strong><span>proof request${r.requests===1?'':'s'}</span><b>${descriptions[i]}</b></div>`).join('')}</div>
-  <p>The browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.</p>
-  <p class="footnote">${source.transfers.toLocaleString('en-US')} transfers in the archive. Balances and members in this test are synthetic. No chat role changed.</p>`
+  <p class="role-test" data-role-test>Mock chat · ${roles[1].updates} renewal · replay blocked · expired at +${roles[1].expiredAt-source.schedule[1]}</p>
+  <p class="footnote">Saved vault reads and ${source.transfers.toLocaleString('en-US')} archived transfers. Synthetic members and holdings. One saved proof checked locally. No chat connected.</p>`
+  result.dataset.state='measured'
  }catch{
   progress.textContent=''
+  result.dataset.state='inconclusive'
   result.textContent='Check incomplete. The archive, test roster or proof could not be verified. No role decision.'
  }finally{verify.disabled=false}
 }

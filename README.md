@@ -1,8 +1,12 @@
 # Still Here
 
+## Current browser check
+
+Verify migration shows the OpenFour vault at three BSC blocks. Its supply share fell from 21.04% to zero and stayed there. A separate 3,798-transfer replay matched holder balances at two heights. Synthetic groups with one shared wallet, twenty, or a missing cutoff trigger 0, 1 and 0 requests. One mock role renewed, rejected a replay and expired. No live chat badge was issued.
+
 ## Judge walkthrough · 26 December 2026
 
-Verify migration checks a saved OpenFour migration at BSC block 126584519 and a local Semaphore proof. The archive replay covered 3,798 transfers. One shared wallet pauses renewal. Twenty allow a proof. Without the migration, requests stop. Members and balances are synthetic. No chat role was issued.
+Verify migration checks a saved OpenFour migration at BSC block 126584519 and a local Semaphore proof. At three historical snapshots the vault held 21.04%, 0% and 0% of supply. A separate archive replay covered 3,798 transfers. One shared wallet pauses renewal. Twenty allow a proof. Without the migration, requests stop. Member lists and their balances are synthetic. Only a mock badge changed.
 
 [Open the interactive check](https://still-here-kyuminkim.vercel.app/) · [Watch the new pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -16,6 +20,20 @@ Verify migration checks a saved OpenFour migration at BSC block 126584519 and a 
 2. Inspect the independent control. A local Semaphore proof extended one test role. The original batch stays paused.
 3. Select **Remove OpenFour event**. The same control balances can no longer establish a cutoff. **Inspect evidence** separates the public chain read from the illustration.
 
+## Inspect the vault before and after the move
+
+Choose **Verify migration** once. [The three archived reads](evidence/public/vault-cuts.json) came from a separate 6.354-second run on 26 December. The [reader](server/three-cuts.ts) checks the BSC chain ID, finalized height and Core migration receipt. It cross-checks historical headers with a second RPC and queries the registry, vault phase, total supply and vault balance at each block. The [browser](src/vault.ts) compares the saved results with the expected migration, exact blocks, raw units and hashes before allowing the role test.
+
+| Historical cut | Block | Vault phase | Supply in vault |
+| --- | ---: | ---: | ---: |
+| B−1 | 126584518 | 1 | 21.04% |
+| B+600 | 126585119 | 3 | 0% |
+| B+1200 | 126585719 | 3 | 0% |
+
+These observations establish the vault state at three points. They do not establish continuous balances, the destination of the tokens or a real member list. Individual indexed balances were reconciled only at the first and last cuts in the earlier archive run. The mock member balances remain independent of the observed vault share.
+
+Run `node server/three-cuts.ts` for a fresh read of the same public historical state. It may fail if either provider lacks archive access. The [Chrome run](evidence/public/browser-vault.json) tested the offline browser comparison in 133 ms at 1440 pixels and 129 ms at 360 pixels. Those durations exclude the network measurements.
+
 ## Verify the OpenFour cutoff
 
 Choose **Verify migration** at the top. The browser runs the [policy](src/migration.ts) against a saved standard-token [Core event](evidence/public/sih.json), a [phase recheck](evidence/public/boundary.json) and a [transfer reconciliation](evidence/public/archive.json). It requires the same chain, token, registry, event transactions, block hashes and trading-to-migrated transition. The measured block **126584519** sets the cutoff. The example assigns synthetic balances and enrollments to two test rounds at that height plus 600 and 1,200 blocks. The archive checked actual indexed balances before migration and at the latter height only. The policy never treats those holders as registered members.
@@ -26,7 +44,7 @@ Choose **Verify migration** at the top. The browser runs the [policy](src/migrat
 | Twenty in common | 1 | 1 | 1 | 1 |
 | Twenty in common, event removed | 0 | 0 | 0 | 0 |
 
-The [browser verifier](src/recheck.ts) counts calls for a saved proof and checks the Ed25519 issuer signature, scope, root and Semaphore proof on the device. No live RPC or proof submission occurs. [Isolated Chrome checks](evidence/public/browser-bridge.json) include both screen widths. Serve over HTTPS or localhost with Web Crypto and WebAssembly enabled. The verifier loads on demand. The policy allows its WebAssembly and local worker code. It does not allow outside data services.
+The [browser verifier](src/recheck.ts) counts calls for a saved proof and checks the Ed25519 issuer signature, scope, root and Semaphore proof on the device. No live RPC or proof submission occurs. Earlier [isolated Chrome checks](evidence/public/browser-bridge.json) include both screen widths. Serve over HTTPS or localhost with Web Crypto and WebAssembly enabled. The verifier loads on demand. The policy allows its WebAssembly and local worker code. It does not allow outside data services.
 
 The [local issuer experiment](server/bridge.ts) separately verified 40 randomized wallet registrations per scenario and used a preloaded role in an in-memory SQLite store. Each scenario uses independent test identities with the specified overlap. Only the eligible control entered the proof callback, extended the role once and rejected replay. Its role expired at the scheduled tick. The [receipt](evidence/public/bridge.json) carries a self-contained test key and proof. It cannot authenticate a production issuer or establish that a real person participated.
 
@@ -38,6 +56,14 @@ node evidence/browser/button.mjs
 ```
 
 The first checks the saved proof locally and rejects a modified proof and a false challenge count. The second prints a fresh randomized result and may fetch official Semaphore circuit artifacts on the first run. It leaves the saved record intact. The final command exercises the production verification button at 1440 and 360 pixels while blocking external requests. A new archive read remains subject to provider availability.
+
+## Mock badge and real chat requirements
+
+After the stored proof passes, [the browser](src/mock-role.ts) extends one mock badge at most once and simulates its scheduled expiry. The proof request gate remains closed when the event is missing, even with the same 20 eligible test members. The proof authenticates membership in a signed test roster. It cannot itself attest how a live issuer selected that roster.
+
+Run `node server/rehearse.ts` to [repeat the local SQLite check](evidence/public/local-role.json). This reconstructs a saved test challenge in memory. The [role service](server/roles.ts) accepted one renewal, rejected a different session and a consumed challenge, and rejected a duplicate nullifier even with the challenge restored for testing. The role was active at +11 and +99 ticks and expired at +100. No external chat requests are made.
+
+A real deployment would need a room operator’s authorization, an authenticated chat session and fresh one-use challenge, independently trusted issuer keys, consent-based registrations and verified balance histories for all required cuts. A scoped chat integration would need durable duplicate protection, removal at expiry and reconciliation after errors. No such live connection, authorization or end-to-end chat update has been demonstrated.
 
 ## What ran
 
@@ -62,7 +88,7 @@ The archive report contains no individual balances or member identifiers. Real r
 
 ## Additional three-height control
 
-On 26 December 2026 UTC a [separate extension](evidence/public/third-height.json) attempted to reconcile every indexed balance at B−1, B+600 and B+1200. It deliberately assumes zero registrations, so a complete run should make zero requests even with real balances. The index returned HTTP 529. PublicNode and dRPC could not supply the required history in the other two attempts. **No three-height balance result or policy result was established by these attempts.** This leaves the earlier two-height observation and synthetic renewal exercise separate.
+On 26 December 2026 UTC a [separate extension](evidence/public/third-height.json) attempted to reconcile every indexed balance at B−1, B+600 and B+1200. It deliberately assumes zero registrations, so a complete run should make zero requests even with real balances. The index returned HTTP 529. PublicNode and dRPC could not supply the required history in the other two attempts. **No three-height holder reconciliation or policy result was established by these attempts.** The later vault-only reader needs no transfer index. This leaves the earlier two-height observation and synthetic renewal exercise separate.
 
 ```sh
 node server/archive.ts --rounds

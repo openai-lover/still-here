@@ -41,6 +41,11 @@ try{
  const elapsedMs=Date.now()-start
  const after=await p.evaluate(()=>{const dialog=document.querySelector('dialog[open]');return [dialog.clientWidth,dialog.scrollWidth]})
  assert.equal(after[0],after[1]);assert(before<=width)
+  assert.equal(await p.locator('[data-verify-result]').getAttribute('data-state'),'measured')
+  assert(await p.locator('dialog[open]').evaluate(d=>d.scrollHeight<=d.clientHeight+1))
+  assert.match(result,/21.04%[\s\S]+phase 1[\s\S]+0%[\s\S]+phase 3[\s\S]+0%[\s\S]+phase 3/)
+  assert.match(result,/1 renewal · replay blocked · expired at \+100/)
+  assert.match(result,/No chat connected/)
   assert.match(result,/126584519/)
   assert.match(result,/0\s+proof requests[\s\S]+1\s+proof request[\s\S]+0\s+proof requests/)
   assert.match(result,/Proof verified/)

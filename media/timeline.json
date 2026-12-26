@@ -62,7 +62,9 @@
   "checks": [
     2,
     44,
+    50,
     56,
+    62,
     69,
     134
   ],
@@ -118,19 +120,19 @@
       "Its expiry moved from tick one sixty to tick two hundred."
     ],
     [
-      47.3,
-      52.6,
-      "We found a real OpenFour migration on BNB Chain."
+      47.12,
+      52.55,
+      "We checked the OpenFour vault at three real blocks."
     ],
     [
-      53.1,
-      58.6,
-      "We checked three thousand seven hundred and ninety-eight transfers."
+      52.82,
+      58.45,
+      "Its share fell from about twenty-one percent to zero after migration."
     ],
     [
-      59,
-      64.6,
-      "The cutoff is real. Our members and their balances are simulated."
+      58.72,
+      64.85,
+      "Our test role renewed once. The simulated chat rejected a replay."
     ],
     [
       65,
@@ -200,8 +202,8 @@
   ],
   "website": "still-here-kyuminkim.vercel.app",
   "verification": [
-    46.5,
+    46.75,
     65,
-    "Proof verified"
+    "Mock chat"
   ]
 }

@@ -49,19 +49,19 @@ Its expiry moved from tick
 one sixty to tick two hundred.
 
 11
-00:00:47,300 --> 00:00:52,600
-We found a real OpenFour
-migration on BNB Chain.
+00:00:47,120 --> 00:00:52,550
+We checked the OpenFour
+vault at three real blocks.
 
 12
-00:00:53,100 --> 00:00:58,600
-We checked three thousand seven
-hundred and ninety-eight transfers.
+00:00:52,820 --> 00:00:58,450
+Its share fell from about twenty-one
+percent to zero after migration.
 
 13
-00:00:59,000 --> 00:01:04,600
-The cutoff is real. Our members
-and their balances are simulated.
+00:00:58,720 --> 00:01:04,850
+Our test role renewed once. The
+simulated chat rejected a replay.
 
 14
 00:01:05,000 --> 00:01:11,000

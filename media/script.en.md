@@ -20,11 +20,11 @@
 
 00:00:42  Its expiry moved from tick one sixty to tick two hundred.
 
-00:00:47  We found a real OpenFour migration on BNB Chain.
+00:00:47  We checked the OpenFour vault at three real blocks.
 
-00:00:53  We checked three thousand seven hundred and ninety-eight transfers.
+00:00:52  Its share fell from about twenty-one percent to zero after migration.
 
-00:00:59  The cutoff is real. Our members and their balances are simulated.
+00:00:58  Our test role renewed once. The simulated chat rejected a replay.
 
 00:01:05  Keep those balances and remove just the OpenFour migration event.
 

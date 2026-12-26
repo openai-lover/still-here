@@ -1,5 +1,9 @@
 # Account check · SUBMITTED
 
+## Current browser check
+
+Verify migration shows the OpenFour vault at three BSC blocks. Its supply share fell from 21.04% to zero and stayed there. A separate 3,798-transfer replay matched holder balances at two heights. Synthetic groups with one shared wallet, twenty, or a missing cutoff trigger 0, 1 and 0 requests. One mock role renewed, rejected a replay and expired. No live chat badge was issued.
+
 2026-12-25 UTC · [Website](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671472202694969) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 [Still Here](https://www.hackquest.io/ko/projects/Still-Here) received a success message for the Four.meme track of BNB Privacy Hackathon at 12:15 UTC on 25 December 2026. The dashboard listed the submission. We reopened the saved form at 12:16 UTC and verified both track selections and all four URLs. This confirms submission only. Prize eligibility is unconfirmed. The OpenFour Builder Form returned a response confirmation.

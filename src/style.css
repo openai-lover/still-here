@@ -106,3 +106,10 @@ a{color:#f8eb9a}
  #testbench h3{font-size:21px}
 }
 @media(max-width:450px){.brand{width:100%;justify-content:flex-start}header button{flex:1}}
+.cuts{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #555581;margin:14px 0;padding:12px 0}
+.cuts div{text-align:center;display:grid;gap:2px;font-size:14px;color:#dad7ff}
+.cuts b{font-size:28px;letter-spacing:-.025em;color:var(--mint)}
+.cuts div:first-child b{color:var(--gold)}
+.cuts div+div{border-left:1px solid #555581}
+.role-test{color:var(--mint);font-weight:650;background:#173a49;text-align:center;border-radius:11px;padding:10px}
+@media(max-width:700px){.cuts div{font-size:12px}.cuts b{font-size:21px}.cuts small{font-size:11px}.role-test{font-size:13px}}

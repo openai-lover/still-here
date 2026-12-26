@@ -1,0 +1,40 @@
+{
+  "chain": 56,
+  "B": 126584519,
+  "eventHash": "0xdce94a767490dc983c2aa85a1e36f1c469ff1683f6c2ffcf5d60978ca79828cc",
+  "tx": "0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06",
+  "token": "0x4b527c9eb6EA4654b068b4050ff9Cb9a5B2e4444",
+  "vault": "0xA5692F96ADf0e2705BC316fB998576C4e7E3f79c",
+  "reader": "https://bnb-mainnet.g.alchemy.com/public",
+  "blocks": "https://bsc-dataseed.bnbchain.org",
+  "observedAt": "2026-12-26T08:48:46.006Z",
+  "finalized": 141571174,
+  "cuts": [
+    {
+      "height": 126584518,
+      "hash": "0x214935373167d7edee91c3bffb9f4b54c19c8d67d41a7eb0347fd77ea6852aac",
+      "phase": 1,
+      "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+      "totalSupply": "1000000000000000000000000000",
+      "vaultUnits": "210417875169188923634168603"
+    },
+    {
+      "height": 126585119,
+      "hash": "0xe7ea806f8a54aaa94106771dbe221c1777ff9da4b61ba7f2099c24df8fd32525",
+      "phase": 3,
+      "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+      "totalSupply": "1000000000000000000000000000",
+      "vaultUnits": "0"
+    },
+    {
+      "height": 126585719,
+      "hash": "0x881625f1d228e09aaa2314ddc5f35b149bfda0dbea42d72c7ee8e17df61369b0",
+      "phase": 3,
+      "core": "0xebe7b6C1089D9F72aD07f34E36d898e44E5e27f3",
+      "totalSupply": "1000000000000000000000000000",
+      "vaultUnits": "0"
+    }
+  ],
+  "ms": 6354,
+  "scope": "Historical registry, phase, total supply and vault balance only. No individual holder, enrollment or chat data."
+}

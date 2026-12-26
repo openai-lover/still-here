@@ -1,10 +1,13 @@
 import {verifyProof,type SemaphoreProof} from '@semaphore-protocol/core'
 import {cases,migration,runLane} from './migration.ts'
+import {vaultCuts} from './vault.ts'
+import {replayRole} from './mock-role.ts'
 import saved from '../evidence/public/bridge.json' with {type:'json'}
 const bytes=(s:string)=>Uint8Array.from(atob(s),v=>v.charCodeAt(0))
 const utf=(s:string)=>new TextEncoder().encode(s)
 export async function check(record=saved){
  const source=migration()
+ const cuts=vaultCuts(source)
  const now=source.schedule[1]
  const {statement,signature,issuerKey,proof}=record.receipt
  const signed=JSON.parse(statement)
@@ -31,5 +34,8 @@ export async function check(record=saved){
   results.push(run)
  }
  if(results.map(v=>v.requests).join()!=='0,1,0'||!results[1].value)throw Error('Missing control')
- return {source,results}
+ const roles=results.map(r=>replayRole(r.value===true,now,signed.expires,proof.nullifier))
+ if(roles.some((r,i)=>r.updates!==record.trials[i].updates||r.retried||r.activeAfterOriginalExpiry!==r.renewed)||
+    roles[1].expiredAt!==now+100)throw Error('Role mismatch')
+ return {source,results,cuts,roles}
 }

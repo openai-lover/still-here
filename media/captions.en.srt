@@ -49,19 +49,19 @@ Its expiry moved from tick
 one sixty to tick two hundred.
 
 11
-00:00:47,000 --> 00:00:53,000
-Which wallets count as early? We
-checked OpenFour on BNB Chain.
+00:00:47,300 --> 00:00:52,600
+We found a real OpenFour
+migration on BNB Chain.
 
 12
-00:00:53,000 --> 00:00:59,000
-The registry returned Core, but
-our sample showed no migration.
+00:00:53,100 --> 00:00:58,600
+We checked three thousand seven
+hundred and ninety-eight transfers.
 
 13
-00:00:59,000 --> 00:01:05,000
-We use simulated balances before
-migration and again at renewal.
+00:00:59,000 --> 00:01:04,600
+The cutoff is real. Our members
+and their balances are simulated.
 
 14
 00:01:05,000 --> 00:01:11,000

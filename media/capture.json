@@ -6,6 +6,13 @@
   ],
   "duration": 135,
   "sourceFrames": 272,
+  "verification": {
+    "start": 46.5,
+    "end": 65,
+    "measuredClickMs": 267,
+    "text": "BSC 56 · Saved migration at block 126584519\n\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nThe browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.\n\n3,798 transfers in the archive. Balances and members in this test are synthetic. No chat role changed.",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
   "replayHz": 2,
   "actions": [

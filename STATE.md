@@ -1,5 +1,13 @@
 # SUBMITTED · Still Here
 
+## Judge walkthrough · 26 December 2026
+
+Verify migration checks a saved OpenFour migration at BSC block 126584519 and a local Semaphore proof. The archive replay covered 3,798 transfers. One shared wallet pauses renewal. Twenty allow a proof. Without the migration, requests stop. Members and balances are synthetic. No chat role was issued.
+
+[Open the interactive check](https://still-here-kyuminkim.vercel.app/) · [Watch the new pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
+## Previous submission record
+
 2026-12-25 UTC · Four.meme · KYUMIN KIM
 
 [Website](https://still-here-kyuminkim.vercel.app/) · [Pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671472202694969) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)

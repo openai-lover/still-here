@@ -1,0 +1,29 @@
+{
+  "slug": "still-here",
+  "recordedAt": "2026-12-26T05:15:52.227Z",
+  "browser": "159.0.8154.113",
+  "indexHash": "e9097907d32974cb6eedce93efd9df19b378dd6dd48e9f93e0249f75c3ced510",
+  "scope": "Isolated loopback production build. External requests blocked. No wallets or public transactions.",
+  "views": [
+    {
+      "width": 1440,
+      "result": "BSC 56 · Saved migration at block 126584519\n\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nThe browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.\n\n3,798 transfers in the archive. Balances and members in this test are synthetic. No chat role changed.",
+      "elapsedMs": 145,
+      "rpcCalls": 0,
+      "bodyWidth": 1140,
+      "dialogViewport": 688,
+      "dialogWidth": 688,
+      "replayButtons": "clicked"
+    },
+    {
+      "width": 360,
+      "result": "BSC 56 · Saved migration at block 126584519\n\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nThe browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.\n\n3,798 transfers in the archive. Balances and members in this test are synthetic. No chat role changed.",
+      "elapsedMs": 132,
+      "rpcCalls": 0,
+      "bodyWidth": 331,
+      "dialogViewport": 320,
+      "dialogWidth": 320,
+      "replayButtons": "clicked"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#151539"><title>Still Here · Before migration</title></head>
 <body>
-<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 46 38"><g fill="none" stroke-width="4"><circle cx="16" cy="19" r="13" stroke="#c6baff"/><circle cx="30" cy="19" r="13" stroke="#8bebd4"/></g></svg>Still Here</div><span class="role">Before migration</span><button data-evidence>Inspect evidence</button></header>
+<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 46 38"><g fill="none" stroke-width="4"><circle cx="16" cy="19" r="13" stroke="#c6baff"/><circle cx="30" cy="19" r="13" stroke="#8bebd4"/></g></svg>Still Here</div><span class="role">Before migration</span><button data-verify-now>Verify migration</button><button data-evidence>Inspect evidence</button></header>
 <main>
 <div class="intro"><div><div class="source">Illustration with 39 synthetic wallets</div>
 <h1>Is the next badge still private?</h1></div>
@@ -17,5 +17,5 @@
 <footer><div><button data-next>Next step</button><button data-restart>Restart</button></div><button data-fault>Remove OpenFour event</button></footer>
 <p class="note">A linked badge can narrow the field. Our 20-wallet minimum is a policy choice. Timing and collusion still matter.</p>
 </main>
-<dialog><div class="cap"><h2>Evidence</h2><button data-close>Close</button></div><div id="records"></div></dialog>
+<dialog><div class="cap"><h2>Evidence</h2><button data-close>Close</button></div><div id="records"></div><section id="testbench" hidden><p id="progress" role="status"></p><div data-verify-result aria-live="polite"></div></section></dialog>
 <script type="module" src="/src/main.ts"></script></body></html>

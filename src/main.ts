@@ -1,13 +1,11 @@
 import './style.css'
-import {decide} from './policy.ts'
-import {fixtureAnchor,pre,rounds,independent,range} from '../fixtures/rounds.ts'
+import {cases,migration} from './migration.ts'
+import {rounds,range} from '../fixtures/rounds.ts'
 import chain from '../evidence/public/chain.json'
 import proof from '../evidence/public/proof.json'
 const q=(s:string)=>document.querySelector<HTMLElement>(s)!
 const dialog=document.querySelector('dialog')!
-const shared=decide(fixtureAnchor,pre,rounds)
-const safe=decide(fixtureAnchor,pre,independent)
-const absent=decide({...fixtureAnchor,migration:undefined},pre,independent)
+const [shared,safe,absent]=cases(migration())
 const steps=[0,8000,18000,27000,37000]
 let step=0,playing=false,timer=0,fault=false
 for(const [i,r] of rounds.entries()){
@@ -23,7 +21,7 @@ function paint(){
  q('.board').classList.toggle('compare',overlapped)
  q('#count b').textContent=overlapped?String(shared.eligible.size):''
  q('#count span').textContent=overlapped?'wallet in both rounds':''
- q('#title').textContent=step===0?'Two rounds meet the minimum.':shared.reason+' · 0 proofs requested'
+ q('#title').textContent=step===0?'Two rounds meet the minimum.':shared.reason+' · 1 shared wallet'
  q('#detail').textContent=step===0?'Each dot marks a wallet eligible before migration and at renewal.':
   'A linked chat badge would point to just one wallet. Existing roles expire on schedule.'
  q('.control h3').textContent=fault?absent.reason:step===4?'Independent group · 1 local renewal':step===3?'Independent group · '+safe.eligible.size+' in both':step===2?'No individual requests':'OpenFour sets the cutoff'
@@ -50,12 +48,42 @@ q('[data-run]').onclick=()=>{
 q('[data-restart]').onclick=()=>{pause();fault=false;step=0;paint()}
 q('[data-next]').onclick=()=>{pause();fault=false;step=(step+1)%steps.length;paint()}
 q('[data-fault]').onclick=()=>{pause();step=4;fault=!fault;paint()}
-q('[data-evidence]').onclick=()=>{pause();paint();dialog.showModal()}
+q('[data-evidence]').onclick=()=>{pause();paint();selectPanel(false);dialog.showModal()}
 q('[data-close]').onclick=()=>dialog.close()
 q('#records').innerHTML=`
-<h3>Recorded · BSC 56 · ${chain.observedAt.slice(0,19)} UTC</h3>
+<h3>Verified historical cutoff</h3><p>OpenFour Core emitted MigrateExecuted in block 126584519. A separate archive replay checked 3,798 transfers. Verify migration compares three policy decisions using this saved event and synthetic members.</p><h3>Earlier sample · BSC 56 · ${chain.observedAt.slice(0,19)} UTC</h3>
 <p>The registry returned Core <a href="https://bscscan.com/address/${chain.core}" target="_blank" rel="noreferrer">${chain.core.slice(0,10)}…${chain.core.slice(-6)}</a>. Blocks ${chain.from}–${chain.through} contained ${chain.created} TokenCreated event and ${chain.migrations} migrations. Mainnet eligibility remains unverified.</p>
 <h3>Illustration · OpenFour cutoff</h3><p>We require MigrateExecuted from Core. Balances at the end of block B−1 exclude buyers in B. Remove the event or break history and the batch waits. Two consecutive holds freeze new issuance.</p>
 <h3>Local replay · Semaphore 4.14.5</h3><p>The issuer checked 40 test registrations across two rounds. A separate role database accepted a session-bound proof in an independent 20-member group. A replay was rejected.</p><p>One run took ${proof.proofMs.toFixed(1)} ms to prove and ${proof.renewalMs.toFixed(1)} ms to verify and update. No public chat roles changed.</p>
 <p>Recheck locally with <code>npm run verify:case</code>. The issuer sees wallets. The role service sees chat sessions. Collusion can link them.</p>`
 paint()
+
+function selectPanel(test:boolean){
+ q('#records').hidden=test
+ q('#testbench').hidden=!test
+ q('.cap h2').textContent=test?'OpenFour migration':'Evidence'
+}
+const verify=q('[data-verify-now]') as HTMLButtonElement
+verify.onclick=async()=>{
+ pause();paint();selectPanel(true)
+ const result=q('[data-verify-result]'),progress=q('#progress')
+ result.replaceChildren()
+ progress.textContent='Checking the saved archive and Semaphore proof on this device…'
+ verify.disabled=true
+ dialog.showModal()
+ try{
+  const {check}=await import('./recheck.ts')
+  const {source,results}=await check()
+  progress.textContent=''
+  const titles=['One in common','All 20 in common','Same 20, no event']
+  const descriptions=['Batch paused','Proof verified','Cutoff unknown']
+  result.innerHTML=`<p class="anchor">BSC 56 · Saved migration at block <a target="_blank" rel="noreferrer" href="https://bscscan.com/tx/${source.tx}">${source.B}</a></p>
+  <h3>Who gets asked for proof?</h3>
+  <div class="lanes">${results.map((r,i)=>`<div><span>${titles[i]}</span><strong>${r.requests}</strong><span>proof request${r.requests===1?'':'s'}</span><b>${descriptions[i]}</b></div>`).join('')}</div>
+  <p>The browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.</p>
+  <p class="footnote">${source.transfers.toLocaleString('en-US')} transfers in the archive. Balances and members in this test are synthetic. No chat role changed.</p>`
+ }catch{
+  progress.textContent=''
+  result.textContent='Check incomplete. The archive, test roster or proof could not be verified. No role decision.'
+ }finally{verify.disabled=false}
+}

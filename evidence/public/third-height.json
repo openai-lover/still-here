@@ -1,0 +1,24 @@
+{
+  "dayUTC": "2026-12-26",
+  "scope": "Optional three-cut extension. No individual address, holder balance or prospective membership stored. All attempts stopped before completing a three-cut check.",
+  "attempts": [
+    {
+      "command": "node server/archive.ts --rounds",
+      "result": "inconclusive",
+      "step": "index HTTP 529",
+      "reason": "read unavailable"
+    },
+    {
+      "command": "node server/archive.ts --rounds-rpc",
+      "result": "inconclusive",
+      "step": "public RPC transfer logs",
+      "reason": "read unavailable"
+    },
+    {
+      "command": "node server/archive.ts --rounds-rpc drpc",
+      "result": "inconclusive",
+      "step": "public RPC transfer logs",
+      "reason": "read unavailable"
+    }
+  ]
+}

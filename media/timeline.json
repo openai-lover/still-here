@@ -6,7 +6,7 @@
     720
   ],
   "replayHz": 2,
-  "thumb": 14,
+  "thumb": 56,
   "actions": [
     [
       0.35,
@@ -61,14 +61,9 @@
   ],
   "checks": [
     2,
-    14,
-    23,
-    32,
-    42,
-    53,
-    68,
-    91,
-    114,
+    44,
+    56,
+    69,
     134
   ],
   "captions": [
@@ -123,19 +118,19 @@
       "Its expiry moved from tick one sixty to tick two hundred."
     ],
     [
-      47,
-      53,
-      "Which wallets count as early? We checked OpenFour on BNB Chain."
+      47.3,
+      52.6,
+      "We found a real OpenFour migration on BNB Chain."
     ],
     [
-      53,
-      59,
-      "The registry returned Core, but our sample showed no migration."
+      53.1,
+      58.6,
+      "We checked three thousand seven hundred and ninety-eight transfers."
     ],
     [
       59,
-      65,
-      "We use simulated balances before migration and again at renewal."
+      64.6,
+      "The cutoff is real. Our members and their balances are simulated."
     ],
     [
       65,
@@ -203,5 +198,10 @@
       "Try Replay renewal, then remove the OpenFour event yourself."
     ]
   ],
-  "website": "still-here-kyuminkim.vercel.app"
+  "website": "still-here-kyuminkim.vercel.app",
+  "verification": [
+    46.5,
+    65,
+    "Proof verified"
+  ]
 }

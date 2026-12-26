@@ -1,0 +1,64 @@
+{
+  "observedAt": "2026-12-26T05:14:43.695Z",
+  "scope": "Recorded BSC migration, simulated rosters and balances. Local test roles only. Clock ticks use block numbers.",
+  "B": 126584519,
+  "tx": "0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06",
+  "schedule": [
+    126585119,
+    126585719
+  ],
+  "trials": [
+    {
+      "kind": "intersection",
+      "status": "rejected",
+      "overlap": 1,
+      "registrations": 40,
+      "requests": 0,
+      "challenges": 0,
+      "proofs": 0,
+      "updates": 0
+    },
+    {
+      "kind": "control",
+      "status": "verified",
+      "overlap": 20,
+      "registrations": 40,
+      "requests": 1,
+      "challenges": 1,
+      "proofs": 1,
+      "updates": 1
+    },
+    {
+      "kind": "removed",
+      "status": "inconclusive",
+      "overlap": 0,
+      "registrations": 40,
+      "requests": 0,
+      "challenges": 0,
+      "proofs": 0,
+      "updates": 0
+    }
+  ],
+  "receipt": {
+    "proof": {
+      "merkleTreeDepth": 5,
+      "merkleTreeRoot": "10408340498326558277071809699293379729062634640200340047300916996344743994760",
+      "nullifier": "10431699696850511625770883137627640631423211489854701166091623686701483463643",
+      "message": "1969474077813542999386718142691033175875284367688105855140",
+      "scope": "9641103577897133653681903905043577708274289184515450334558693599624105958549",
+      "points": [
+        "6032329705107024049995152722251310313189326754709337672167183784422595502329",
+        "15584776638839112170304402290808058394191689612110742302610747514982463852288",
+        "21459254786273365805654915689917093087373089008897358595801384165775220776361",
+        "3091825122951341678741782098845712101717083038483874258469287233171155247715",
+        "2568151153686480674280436643015407822810967015559266062393597108135375012672",
+        "16691687722887872033148305578206910655511806200085906786169357342928543917795",
+        "8338644416500400725363457364332404673729792052117497351188964552107346939937",
+        "11952763146462414829834120733633082794488901720045936591424483445976575058729"
+      ]
+    },
+    "statement": "{\"service\":\"https://role.test\",\"room\":\"club\",\"policy\":\"before-v1\",\"round\":126585719,\"expires\":126585819,\"root\":\"10408340498326558277071809699293379729062634640200340047300916996344743994760\",\"size\":20}",
+    "signature": "l25Jjou6WLPhTt0LvvbxFeQyKebyJlighEG1F/xL9rcWkEtpOONWZFDPlWtyGtiEBjAKvWfPuD9o136PnjEJDQ==",
+    "issuerKey": "MCowBQYDK2VwAyEAgy0WLUd1d1JFoDvVbZEu2h8B+iGI+RqKaWhGrpFkILo="
+  }
+}

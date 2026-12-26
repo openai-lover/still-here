@@ -1,0 +1,26 @@
+{
+  "previousRevision": "b998525725eed3a03364713a2dd78ffae089eed0",
+  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 14,
+  "version": "2026-12-26",
+  "sourceFiles": {
+    "deployments/web.tar.gz": "171d98e7985c64e08445fd47babf44c9a5f470017e254d7e9cb2e0a663f84cae",
+    "media/pitch.mp4": "2ed649b4b4206f404b4f563d20496b89707cef2ae3206752a729e2e5014f4459",
+    "media/captions.en.srt": "0637e12555beaae12a03462c24e253fc3d59d99c0715511eb5e1737a5bb33b18",
+    "media/thumbnail.png": "c333e25d2e281bd3d1a438abeef7b9fff5872409850ee2c7aefea3fecce9a3b3"
+  },
+  "assets": {
+    "assets/index-BvJDwEOy.css": "01e7c09bdcc22b18a9c3eb366a35966920736628fd7431d1e6a4ba44c2354170",
+    "assets/index-CDQIzp5x.js": "f8895875ff745fee27766db8bec7fcfc0afd48a1b1d935a68f4afaf62a261551",
+    "assets/recheck-CUh6Fy68.js": "8b01b11d6586eba6c3bf16e898b50c0f37d5fd3aa73d5972960993d155ab3c11",
+    "index.html": "e9097907d32974cb6eedce93efd9df19b378dd6dd48e9f93e0249f75c3ced510"
+  },
+  "duration": 135,
+  "verification": {
+    "start": 46.5,
+    "end": 65,
+    "measuredClickMs": 267,
+    "text": "BSC 56 · Saved migration at block 126584519\n\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nThe browser checked the signed test roster and one saved Semaphore proof. The request counts match the local issuer test.\n\n3,798 transfers in the archive. Balances and members in this test are synthetic. No chat role changed.",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  }
+}

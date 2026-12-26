@@ -1,5 +1,11 @@
 # Still Here
 
+## Judge walkthrough · 26 December 2026
+
+Verify migration checks a saved OpenFour migration at BSC block 126584519 and a local Semaphore proof. The archive replay covered 3,798 transfers. One shared wallet pauses renewal. Twenty allow a proof. Without the migration, requests stop. Members and balances are synthetic. No chat role was issued.
+
+[Open the interactive check](https://still-here-kyuminkim.vercel.app/) · [Watch the new pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 [Interactive demo](https://still-here-kyuminkim.vercel.app/) · [English pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/still-here/blob/cacb792cf61c80af66d722e88a7883d57387ba92/server/openfour.ts) · [Release checks](deployments/release.json)
 
 **Twenty eligible wallets twice. Just one in common.** A badge renewed by the same chat account can narrow a candidate set across rounds. Still Here checks the whole batch before a member asks for a proof.
@@ -10,6 +16,29 @@
 2. Inspect the independent control. A local Semaphore proof extended one test role. The original batch stays paused.
 3. Select **Remove OpenFour event**. The same control balances can no longer establish a cutoff. **Inspect evidence** separates the public chain read from the illustration.
 
+## Verify the OpenFour cutoff
+
+Choose **Verify migration** at the top. The browser runs the [policy](src/migration.ts) against a saved standard-token [Core event](evidence/public/sih.json), a [phase recheck](evidence/public/boundary.json) and a [transfer reconciliation](evidence/public/archive.json). It requires the same chain, token, registry, event transactions, block hashes and trading-to-migrated transition. The measured block **126584519** sets the cutoff. The example assigns synthetic balances and enrollments to two test rounds at that height plus 600 and 1,200 blocks. The archive checked actual indexed balances before migration and at the latter height only. The policy never treats those holders as registered members.
+
+| Synthetic test | Browser proof requests | Local challenges | Local proofs | Local role updates |
+| --- | ---: | ---: | ---: | ---: |
+| One wallet in common | 0 | 0 | 0 | 0 |
+| Twenty in common | 1 | 1 | 1 | 1 |
+| Twenty in common, event removed | 0 | 0 | 0 | 0 |
+
+The [browser verifier](src/recheck.ts) counts calls for a saved proof and checks the Ed25519 issuer signature, scope, root and Semaphore proof on the device. No live RPC or proof submission occurs. [Isolated Chrome checks](evidence/public/browser-bridge.json) include both screen widths. Serve over HTTPS or localhost with Web Crypto and WebAssembly enabled. The verifier loads on demand. The policy allows its WebAssembly and local worker code. It does not allow outside data services.
+
+The [local issuer experiment](server/bridge.ts) separately verified 40 randomized wallet registrations per scenario and used a preloaded role in an in-memory SQLite store. Each scenario uses independent test identities with the specified overlap. Only the eligible control entered the proof callback, extended the role once and rejected replay. Its role expired at the scheduled tick. The [receipt](evidence/public/bridge.json) carries a self-contained test key and proof. It cannot authenticate a production issuer or establish that a real person participated.
+
+```sh
+node server/verify-bridge.ts
+node server/bridge.ts
+# After npm run build, with Chrome installed
+node evidence/browser/button.mjs
+```
+
+The first checks the saved proof locally and rejects a modified proof and a false challenge count. The second prints a fresh randomized result and may fetch official Semaphore circuit artifacts on the first run. It leaves the saved record intact. The final command exercises the production verification button at 1440 and 360 pixels while blocking external requests. A new archive read remains subject to provider availability.
+
 ## What ran
 
 | Source | Observation | Boundary |
@@ -19,9 +48,9 @@
 | [Local issuer and verifier](server/prove.ts) | 40 wallet signatures across two rounds. One role extended from test tick 160 to 200. Other sessions, old challenges and duplicate use failed. | Random test wallets and local SQLite stores. No external chat privileges. |
 | [Isolated Chrome](evidence/public/device.json) | The browser created an SDK proof in a separate replay. Of two concurrent submissions, one succeeded. The role expired at 200. | An in-memory prior roster and local intercepted origins. No production operator separation tested. |
 
-## What changed after the video sample
+## Why the two samples differ
 
-At 00:53 the [pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) describes a [9,000-block window](evidence/public/chain.json) with zero migrations. The public replay uses simulated rosters. A **later archive check** found a migration at an earlier block, outside that window. The demonstration and the mainnet evidence are separate cases.
+An earlier sample covered a [9,000-block window](evidence/public/chain.json) with zero migrations. A subsequent archive check found a migration at an earlier block, outside that window. The public replay now uses that cutoff and simulated rosters.
 
 1. The [first historical search](evidence/public/sih.json) confirmed two SIH migration receipts. One asset had a nonstandard tag and was excluded. That run could not read the historical Registry.
 2. The [archive reader](server/archive.ts) recovered the Registry at the standard token's [creation](https://bscscan.com/tx/0x5399df9c491fe9bb43cbb048ba5bc3290e574185d5954f571dfc690204da2402) and [migration](https://bscscan.com/tx/0x9710aca89949f83969a0b62c68a9d3a0ca3963a218f82d02042d355630a75c06). Both returned the event emitter. The vault was Trading at block **126584518** and Migrated at block **126584519**, where Core emitted MigrateExecuted at log 50.
@@ -30,6 +59,18 @@ At 00:53 the [pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) describe
 A [repeat attempt](evidence/public/archive-rerun.json) stopped when the index returned HTTP 529. To check the event without that index, run `node server/archive.ts --boundary-only`. The [independent boundary check](evidence/public/boundary.json) reproduced both phase values and all four block hashes. It skips balance checks.
 
 The archive report contains no individual balances or member identifiers. Real registration, membership eligibility and live badge issuance remain unverified. Read the [method and limitations](evidence/public/archive.md) before interpreting the two snapshots.
+
+## Additional three-height control
+
+On 26 December 2026 UTC a [separate extension](evidence/public/third-height.json) attempted to reconcile every indexed balance at B−1, B+600 and B+1200. It deliberately assumes zero registrations, so a complete run should make zero requests even with real balances. The index returned HTTP 529. PublicNode and dRPC could not supply the required history in the other two attempts. **No three-height balance result or policy result was established by these attempts.** This leaves the earlier two-height observation and synthetic renewal exercise separate.
+
+```sh
+node server/archive.ts --rounds
+node server/archive.ts --rounds-rpc
+node server/archive.ts --rounds-rpc drpc
+```
+
+These optional commands use the same public historical token. They keep indexed addresses and balances in memory. No wallet signing or chat membership is involved.
 
 ## Run the checks
 

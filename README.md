@@ -1,5 +1,11 @@
 # Still Here
 
+## Interactive edition
+
+Compare the two groups of wallets, then verify the migration. The groups are synthetic and the migration record is a historical BSC observation.
+
+[Open the updated app](https://still-here-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 ## Current browser check
 
 Verify migration shows the OpenFour vault at three BSC blocks. Its supply share fell from 21.04% to zero and stayed there. A separate 3,798-transfer replay matched holder balances at two heights. Synthetic groups with one shared wallet, twenty, or a missing cutoff trigger 0, 1 and 0 requests. One mock role renewed, rejected a replay and expired. No live chat badge was issued.

@@ -10,29 +10,46 @@ const steps=[0,8000,18000,27000,37000]
 let step=0,playing=false,timer=0,fault=false
 for(const [i,r] of rounds.entries()){
   const list=document.querySelectorAll('.grid')[i]
+  let sequence=0
   for(const id of range(40)){
     const slot=document.createElement('i')
     slot.className=id==='40'?'spacer':(r.enrolled.has(id)?'member':'')+(shared.eligible.has(id)?' shared':'')
+    if(r.enrolled.has(id)){
+      const point=shared.eligible.has(id)?0:++sequence
+      const ring=point<12?12:8
+      const angle=(point%12)/ring*Math.PI*2
+      const radius=ring===12?43:26
+      slot.style.setProperty('--x',50+(i?-1:1)*Math.cos(angle)*radius+'%')
+      slot.style.setProperty('--y',50+Math.sin(angle)*radius+'%')
+      slot.style.setProperty('--delay',(point%5)*33+'ms')
+    }
     list.appendChild(slot)
   }
 }
 function paint(){
+ document.body.dataset.state=step===0&&!playing?'initial':'active'
+ const tools=document.querySelector('details')!
+ if(step>=2)tools.open=true
+
  const overlapped=step>0
  q('.board').classList.toggle('compare',overlapped)
+ q('.intersect').setAttribute('aria-label',overlapped?'Separate the two rounds':'Compare the two rounds')
  q('#count b').textContent=overlapped?String(shared.eligible.size):''
  q('#count span').textContent=overlapped?'wallet in both rounds':''
- q('#title').textContent=step===0?'Two rounds meet the minimum.':shared.reason+' · 1 shared wallet'
- q('#detail').textContent=step===0?'Each dot marks a wallet eligible before migration and at renewal.':
+ q('#title').textContent=step===0?'Both rounds have 20 wallets.':shared.reason+' · 1 shared wallet'
+ q('#detail').textContent=step===0?'How many wallets appear in both groups?':
   'A linked chat badge would point to just one wallet. Existing roles expire on schedule.'
  q('.control h3').textContent=fault?absent.reason:step===4?'Independent group · 1 local renewal':step===3?'Independent group · '+safe.eligible.size+' in both':step===2?'No individual requests':'OpenFour sets the cutoff'
  q('.control p').textContent=fault?'Same balances. Without a Core migration, even the control group must wait.':
    step===4?'Semaphore proof verified. Test expiry moved from tick '+proof.beforeExpiry+' to '+proof.afterExpiry+'.':
    step===3?'This separate group may request a proof. The first batch stays paused.':step===2?'No proof, challenge or role update. After two holds, new issuance stops too.':'Check the same wallet at the end of the block before migration and again at renewal.'
  q('.control').classList.toggle('warning',fault)
- q('[data-run]').textContent=playing?'Pause':step===0||step===4?'Replay renewal':'Resume'
+ if(step>=2)q('#detail').textContent=q('.control h3').textContent+' · '+q('.control p').textContent
+ q('[data-run]').textContent=playing?'Pause':step===0?'Compare rounds':step===4?'Replay renewal':'Resume'
  q('[data-next]').textContent=step===4?'First step':'Next step'
  q('[data-fault]').textContent=fault?'Restore OpenFour event':'Remove OpenFour event'
 }
+q('.intersect').onclick=()=>q('.board').classList.contains('compare')?q('[data-restart]').click():q('[data-next]').click()
 function pause(){clearTimeout(timer);playing=false}
 function queue(){
  clearTimeout(timer)
@@ -43,9 +60,10 @@ function queue(){
 q('[data-run]').onclick=()=>{
  if(playing){pause();paint();return}
  if(step===4)step=0
+ else if(step===0)step=1
  fault=false;playing=true;queue()
 }
-q('[data-restart]').onclick=()=>{pause();fault=false;step=0;paint()}
+q('[data-restart]').onclick=()=>{pause();fault=false;step=0;document.querySelector('details')!.open=false;paint()}
 q('[data-next]').onclick=()=>{pause();fault=false;step=(step+1)%steps.length;paint()}
 q('[data-fault]').onclick=()=>{pause();step=4;fault=!fault;paint()}
 q('[data-evidence]').onclick=()=>{pause();paint();selectPanel(false);dialog.showModal()}

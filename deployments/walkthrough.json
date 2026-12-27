@@ -1,19 +1,19 @@
 {
-  "previousRevision": "a6554174891913b8f3d40af5366d2c314e633f16",
-  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "055d7888ac0725ee10b5324723bf65a7fb2820b7",
+  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 17,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "f788ac900e33f48d7ec6ab9abfccdd2902759b319bc0f043b62068efc254ade5",
+    "deployments/web.tar.gz": "b9e6d58bbac4cb0b0b15ef3f97cc6954062d9888e6f9c4ba0a29950c46f80581",
     "media/pitch.mp4": "9210fb47fb26c5e8a48dd39eb222e8c797c8a698e57611f2871d26f4969f868f",
     "media/captions.en.srt": "d81fabafb1ed7802e4ec89624e9b0743637288d281f2b68a7a1c9320b9eabf40",
     "media/thumbnail.png": "7b8e6a9628b948f33e065a1191b7ccd7511fb0346dd76446136fec9aa771048c"
   },
   "assets": {
-    "assets/index-B5M0fS0E.js": "ad8e3bfdfb4695ce3e7abaf60a35489fa2d2878b815efaa00ab5f64608777396",
-    "assets/index-BK9IvAUy.css": "c2178f52bf10ebda088dca2274ad1fcab8e9fd142c5079ae11e820ebfd1a9c03",
-    "assets/recheck-CDZ99myt.js": "819e5d2888438201ef97a0df90a54bf49c222f96b47e57c6b293c81f6d14a0b8",
-    "index.html": "2e6082b22d6233dba3f1ea26f9f2304e1c58cdcdcc0b114dd12af0cd7c541323"
+    "assets/index-CnkbEjpv.js": "293cf7348508b6846065b2ddd1a8a61fa7da0cc10b85d8bacbea244832fb02e7",
+    "assets/index-CoWueMOF.css": "ed36bddf93cbe75f1540f5fad02542f7662b7d0c91558ab3635ad042eccbad35",
+    "assets/recheck-CH8Zc-rC.js": "0171821530747993d4a40e30b9e3946ea421a905f7ace311908f08ae22b3e586",
+    "index.html": "41a02b8d8d24e4084d829a3ea0c63a6a50c7acf6d2d7cb582fbd74555270b5dc"
   },
   "duration": 135,
   "verification": {
@@ -23,5 +23,15 @@
     "text": "BSC 56 · Saved migration at block 126584519\n\nBefore · −1\n21.04%\nin vault · phase 1\n+600 blocks\n0%\nin vault · phase 3\n+1,200 blocks\n0%\nin vault · phase 3\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nMock chat · 1 renewal · replay blocked · expired at +100\n\nSaved vault reads and 3,798 archived transfers. Synthetic members and holdings. One saved proof checked locally. No chat connected.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
+  "interfaceChecks": {
+    "environment": "Local production build in Chrome. Public read-only data where applicable.",
+    "viewportWidths": [
+      1440,
+      390,
+      320,
+      1024
+    ],
+    "checked": "First screen, example replay, and desktop verification. No horizontal page overflow observed."
   }
 }

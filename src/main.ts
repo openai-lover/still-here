@@ -47,7 +47,7 @@ function paint(){
  document.body.dataset.mode=mode
  const group=fault?absent:safe
  const common=shared.eligible.size
- const current=step===0?['How many wallets return?','Each dot can earn an early holder badge in that round.']:
+ const current=step===0?['How many wallets return?','Each dot is an early holder at the OpenFour cutoff.']:
   step===1?['One wallet would stand out.','A second badge could give it away. We pause the group before asking anyone for proof.']:
   fault?['No event. No renewal.','Without the OpenFour record, we can’t tell who held the token early. Even the second group must wait.']:
   step===2?['What if all 20 return?','Here’s a different group. Its 20 returning wallets meet our minimum for a private badge request.']:

@@ -1,19 +1,19 @@
 {
-  "previousRevision": "6f0945ecea850b1a98a8c6ed907f8725ae7b78bc",
+  "previousRevision": "42c2d195cced3bb4d960fbc63d58bc3a00439419",
   "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 17,
   "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "7fb2b292c72abf5b37ff4a28fb8098c8dbe85836ccbf0951c46e1caab8d0ccff",
+    "deployments/web.tar.gz": "78a4bcc3648131e3fd8b49a4872f3be4c491f38ed46f9b3b5290d27a9e200db7",
     "media/pitch.mp4": "9210fb47fb26c5e8a48dd39eb222e8c797c8a698e57611f2871d26f4969f868f",
     "media/captions.en.srt": "d81fabafb1ed7802e4ec89624e9b0743637288d281f2b68a7a1c9320b9eabf40",
     "media/thumbnail.png": "7b8e6a9628b948f33e065a1191b7ccd7511fb0346dd76446136fec9aa771048c"
   },
   "assets": {
-    "assets/index-DCeia_7m.js": "dd3f19ddb37216fef885e576dae5ec6c48fff932ee8747a7f71befe464d3f0ef",
+    "assets/index-DrERxeeR.js": "32e0c8116794eb4931f5bc153099535cccda2a1bbcd6f79202e626163c9633d4",
     "assets/index-QmNx3UGJ.css": "6991d83fa0c561f8c39c602ad98dae0923f80bda4f60d5ba2a81aff60998d798",
-    "assets/recheck-B-g6coR7.js": "949f0f1ac86a2ace02f3851f6358ce2007f2b4182cb4dc108120d551aba8de4a",
-    "index.html": "5d5b353a6c99acc301bba0aafa0a4ca22a56fc9c019f75cb302c6bc5be607b9b",
+    "assets/recheck-CaK00rqR.js": "764bbed869c2b7be01581185edb02a74249badc584006d63d083782d40e11800",
+    "index.html": "0cf75c3aa925a1af794f4a2e42ffb7327f28886667e14b32b8ea696e564031db",
     "light.webp": "c7a59a1454ecee7de1ec4e469ef310ce6c9f8309b6f0de65bb4264717a820aaa",
     "mark.svg": "9b8747bd53c5dfac28c7e099aab763a8fd12f6fd5100703388c59ea8b42eb61b"
   },

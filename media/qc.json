@@ -1,50 +1,15 @@
 {
+  "seconds": 135,
+  "sha256": "6fdf4b7b68bb67a19279538295f14640f39e696aa32ee63fc6625d2fc4461264",
+  "bytes": 9436516,
   "checks": {
-    "fullDecode": true,
-    "expectedDuration": true,
-    "expectedFrames": true,
-    "hd": true,
-    "h264": true,
-    "chrominance": true,
-    "fps": true,
+    "duration": true,
+    "codec": true,
+    "frames": true,
+    "resolution": true,
     "fastStart": true,
-    "srtMatchesTimeline": true,
-    "noBlackIntervals": true,
-    "audioLevel": true
-  },
-  "duration": 135,
-  "frameCount": 4050,
-  "frameRate": "30/1",
-  "sizeBytes": 6437420,
-  "video": "h264",
-  "pixelFormat": "yuv420p",
-  "resolution": [
-    1920,
-    1080
-  ],
-  "audio": {
-    "codec": "aac",
-    "duration": "135.000000",
-    "peak": "-9.5 dB",
-    "silentIntervals": [
-      "silence_start: 36.3813",
-      "silence_end: 37.403 | silence_duration: 1.02175",
-      "silence_start: 46.4585",
-      "silence_end: 49.0547 | silence_duration: 2.59617",
-      "silence_start: 124.214",
-      "silence_end: 125.314 | silence_duration: 1.09977"
-    ]
-  },
-  "blackIntervals": [],
-  "cues": 26,
-  "reviewFrames": [
-    "review/002s.jpg",
-    "review/044s.jpg",
-    "review/050s.jpg",
-    "review/056s.jpg",
-    "review/062s.jpg",
-    "review/069s.jpg",
-    "review/134s.jpg"
-  ],
-  "scope": "Full stream decode, timestamp and format checks. Inspect review frames for content and caption alignment."
+    "openCaptions": true,
+    "sourceRecorded": true,
+    "decoded": true
+  }
 }

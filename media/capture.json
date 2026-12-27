@@ -1,72 +1,101 @@
 {
-  "version": "159.0.8154.113",
-  "viewport": [
-    1440,
-    720
+  "timingNotes": [
+    "late [data-restart] 1155"
   ],
-  "duration": 135,
-  "sourceFrames": 272,
-  "verification": {
-    "start": 46.75,
-    "end": 65,
-    "measuredClickMs": 237,
-    "text": "BSC 56 · Saved migration at block 126584519\n\nBefore · −1\n21.04%\nin vault · phase 1\n+600 blocks\n0%\nin vault · phase 3\n+1,200 blocks\n0%\nin vault · phase 3\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nMock chat · 1 renewal · replay blocked · expired at +100\n\nSaved vault reads and 3,798 archived transfers. Synthetic members and holdings. One saved proof checked locally. No chat connected.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
-  },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
-  "replayHz": 2,
+  "origin": "https://still-here-kyuminkim.vercel.app",
+  "seconds": 135,
+  "width": 1440,
+  "height": 810,
+  "fps": 30,
+  "frameCount": 4050,
+  "start": "2026-12-27T12:02:19.866Z",
+  "ok": true,
+  "errors": [],
+  "sourceSHA256": "b919d6ab71df29c3c4b1d6b99a75b0ca2ba6594577a8df47d98e5eee83b40609",
   "actions": [
     {
-      "at": 0.35,
-      "op": "click",
-      "completed": 0.35
+      "at": 4032,
+      "action": "[data-run]",
+      "x": 720,
+      "y": 661
     },
     {
-      "at": 45,
-      "op": "click",
-      "completed": 45
+      "at": 46092,
+      "action": "[data-fault]",
+      "x": 665,
+      "y": 660
     },
     {
-      "at": 64,
-      "op": "click",
-      "completed": 64
+      "at": 55074,
+      "action": "[data-fault]",
+      "x": 665,
+      "y": 663
     },
     {
-      "at": 65,
-      "op": "click",
-      "completed": 65
+      "at": 64063,
+      "action": "[data-verify-now]",
+      "x": 1285,
+      "y": 38
     },
     {
-      "at": 78,
-      "op": "click",
-      "completed": 78
+      "at": 73050,
+      "action": "txt:See saved vault balances",
+      "x": 720,
+      "y": 269
     },
     {
-      "at": 81,
-      "op": "click",
-      "completed": 81
+      "at": 80307,
+      "action": "escape"
     },
     {
-      "at": 102,
-      "op": "click",
-      "completed": 102
+      "at": 82047,
+      "action": "[data-tools] summary",
+      "x": 720,
+      "y": 740
     },
     {
-      "at": 119,
-      "op": "click",
-      "completed": 119
+      "at": 83046,
+      "action": "[data-evidence]",
+      "x": 720,
+      "y": 766
     },
     {
-      "at": 119.4,
-      "op": "click",
-      "completed": 119.4
+      "at": 85052,
+      "action": "txt:How members qualify",
+      "x": 720,
+      "y": 482
     },
     {
-      "at": 129,
-      "op": "click",
-      "completed": 129
+      "at": 91077,
+      "action": "txt:Semaphore proof and privacy limits",
+      "x": 720,
+      "y": 584
+    },
+    {
+      "at": 92862,
+      "action": "scroll:1"
+    },
+    {
+      "at": 98131,
+      "action": "escape"
+    },
+    {
+      "at": 100655,
+      "action": "[data-restart]",
+      "x": 839,
+      "y": 543
+    },
+    {
+      "at": 103048,
+      "action": "[data-run]",
+      "x": 720,
+      "y": 661
+    },
+    {
+      "at": 128843,
+      "action": "[data-restart]",
+      "x": 839,
+      "y": 661
     }
-  ],
-  "scriptErrors": []
+  ]
 }

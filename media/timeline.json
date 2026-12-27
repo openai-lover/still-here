@@ -1,209 +1,115 @@
 {
-  "title": "Still Here | Before migration",
+  "title": "Still Here",
+  "sponsor": "Four.meme",
   "duration": 135,
-  "viewport": [
-    1440,
-    720
+  "fps": 30,
+  "url": "https://still-here-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "Could a badge identify you?",
+      "evidence": "Synthetic wallets",
+      "caption": "Twenty wallets qualify each time. What if only one belongs to both groups?"
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "One wallet stands out",
+      "evidence": "Synthetic wallets",
+      "caption": "Renewing a public badge could reveal that wallet. We pause the whole group."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "A different group",
+      "evidence": "Synthetic wallets",
+      "caption": "In this separate group, twenty wallets return. A member can now request a proof."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "One badge renewed",
+      "evidence": "Local test result",
+      "caption": "A member of that second group renewed a test badge. The first group stayed paused."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "Before anyone asks",
+      "evidence": "Local policy",
+      "caption": "We check the overlap before asking anyone to prove they own a wallet."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "Take away the cutoff",
+      "evidence": "Missing event test",
+      "caption": "Keep every balance the same. Remove the OpenFour event, and both groups wait."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "Restore the event",
+      "evidence": "Historical record",
+      "caption": "OpenFour tells us when trading moved. That gives early holders a common cutoff."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Three possible outcomes",
+      "evidence": "Local verification",
+      "caption": "The browser checks three cases. Only one qualifies for a proof request."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "Follow the vault",
+      "evidence": "BSC archive",
+      "caption": "In the saved chain history, the vault’s share fell to zero after migration."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "Who held early?",
+      "evidence": "Eligibility rule",
+      "caption": "We use balances just before the move. Anyone buying during it is too late."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "A proof tied to a session",
+      "evidence": "Local Semaphore test",
+      "caption": "A Semaphore proof renewed one test role. Reusing that proof failed."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "What others might learn",
+      "evidence": "Synthetic wallets",
+      "caption": "A badge can link two rounds even when the chat never displays a wallet address."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "Look for the overlap",
+      "evidence": "Synthetic wallets",
+      "caption": "If a member kept the same wallet, only one candidate fits both rounds."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "Twenty is a policy",
+      "evidence": "Synthetic wallets",
+      "caption": "Timing or collusion can still reveal a link, even in a larger group."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Compare two groups",
+      "evidence": "Interactive demo",
+      "caption": "Choose Replay renewal, then remove the OpenFour event and see who has to wait."
+    }
   ],
-  "replayHz": 2,
-  "thumb": 56,
-  "actions": [
-    [
-      0.35,
-      "click",
-      "[data-run]"
-    ],
-    [
-      45,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      64,
-      "click",
-      "[data-close]"
-    ],
-    [
-      65,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      78,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      81,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      102,
-      "click",
-      "[data-close]"
-    ],
-    [
-      119,
-      "click",
-      "[data-restart]"
-    ],
-    [
-      119.4,
-      "click",
-      "[data-run]"
-    ],
-    [
-      129,
-      "click",
-      "[data-restart]"
-    ]
-  ],
-  "checks": [
-    2,
-    44,
-    50,
-    56,
-    62,
-    69,
-    134
-  ],
-  "captions": [
-    [
-      0,
-      4,
-      "Twenty wallets qualified last round in this synthetic example."
-    ],
-    [
-      4,
-      8,
-      "Twenty qualify again. Is it safe to renew the badge?"
-    ],
-    [
-      8,
-      13,
-      "A visible badge links the same chat account across both rounds."
-    ],
-    [
-      13,
-      18,
-      "If that member kept one wallet, only one candidate fits both."
-    ],
-    [
-      18,
-      23,
-      "Still Here pauses the whole batch before anyone requests a proof."
-    ],
-    [
-      23,
-      27,
-      "No member has to identify their wallet to the room."
-    ],
-    [
-      27,
-      32,
-      "Now look at a separate group with twenty wallets in common."
-    ],
-    [
-      32,
-      37,
-      "The second group can renew while the first remains paused."
-    ],
-    [
-      37,
-      42,
-      "A real Semaphore proof extended one test role in our local run."
-    ],
-    [
-      42,
-      47,
-      "Its expiry moved from tick one sixty to tick two hundred."
-    ],
-    [
-      47.12,
-      52.55,
-      "We checked the OpenFour vault at three real blocks."
-    ],
-    [
-      52.82,
-      58.45,
-      "Its share fell from about twenty-one percent to zero after migration."
-    ],
-    [
-      58.72,
-      64.85,
-      "Our test role renewed once. The simulated chat rejected a replay."
-    ],
-    [
-      65,
-      71,
-      "Keep those balances and remove just the OpenFour migration event."
-    ],
-    [
-      71,
-      77,
-      "Even the independent group must wait without that cutoff."
-    ],
-    [
-      77,
-      82,
-      "Restore the event and the independent group qualifies again."
-    ],
-    [
-      82,
-      87,
-      "The issuer checked wallet signatures across two test rounds."
-    ],
-    [
-      87,
-      92,
-      "The role service checked a proof bound to one chat session."
-    ],
-    [
-      92,
-      97,
-      "Reusing it in another session failed in the local test."
-    ],
-    [
-      97,
-      102,
-      "You can verify the group proof with the command shown here."
-    ],
-    [
-      102,
-      108,
-      "Twenty is a policy choice. It cannot guarantee anonymity."
-    ],
-    [
-      108,
-      114,
-      "Timing and collusion between operators can still reveal a member."
-    ],
-    [
-      114,
-      119,
-      "Two snapshots alone cannot prove that someone held continuously."
-    ],
-    [
-      119,
-      125,
-      "A badge can look private today and identify someone tomorrow."
-    ],
-    [
-      125,
-      130,
-      "Watch the two lists align around a single shared wallet."
-    ],
-    [
-      130,
-      135,
-      "Try Replay renewal, then remove the OpenFour event yourself."
-    ]
-  ],
-  "website": "still-here-kyuminkim.vercel.app",
-  "verification": [
-    46.75,
-    65,
-    "Mock chat"
-  ]
+  "action": "Replay renewal"
 }

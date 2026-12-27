@@ -1,21 +1,29 @@
 # Still Here
 
+Two groups of 20 eligible wallets can share just one wallet. Still Here checks for that privacy risk before asking someone to renew a badge.
+
+[Try the app](https://still-here-kyuminkim.vercel.app/) · [Watch the English demo](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/captions.en.srt) · [Check the files](deployments/walkthrough.json)
+
 ## Interactive edition
 
-Bring the badge groups together to see why a lone returning wallet can give someone away. The wallets are synthetic. Verify migration checks a historical BSC observation.
+Replay the renewal, compare the two groups and remove the OpenFour event.
 
-[Open the updated app](https://still-here-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+Verify migration checks a saved BSC event at block 126584519. Replaying 3,798 transfers matched historical balances at two heights. A local Semaphore test renewed one mock role and blocked a replay. The groups are synthetic, 20 is our policy threshold and no live chat role was issued.
 
+[Film and reproduction](media/README.md) · [Browser capture](media/capture.json) · [Media checks](media/qc.json) · [Submission links](submission/links.json)
 
-## Current browser check
+## Technical record
+
+The notes below preserve earlier experiments and their limitations. Some controls had different names in those builds. Use the interactive edition above for the current walkthrough.
+
+## Earlier browser test
 
 Verify migration shows the OpenFour vault at three BSC blocks. Its supply share fell from 21.04% to zero and stayed there. A separate 3,798-transfer replay matched holder balances at two heights. Synthetic groups with one shared wallet, twenty, or a missing cutoff trigger 0, 1 and 0 requests. One mock role renewed, rejected a replay and expired. No live chat badge was issued.
 
-## Judge walkthrough · 26 December 2026
+## Trial notes · 26 December 2026
 
 Verify migration checks a saved OpenFour migration at BSC block 126584519 and a local Semaphore proof. At three historical snapshots the vault held 21.04%, 0% and 0% of supply. A separate archive replay covered 3,798 transfers. One shared wallet pauses renewal. Twenty allow a proof. Without the migration, requests stop. Member lists and their balances are synthetic. Only a mock badge changed.
 
-[Open the interactive check](https://still-here-kyuminkim.vercel.app/) · [Watch the new pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 [Interactive demo](https://still-here-kyuminkim.vercel.app/) · [English pitch](https://still-here-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/still-here/blob/cacb792cf61c80af66d722e88a7883d57387ba92/server/openfour.ts) · [Release checks](deployments/release.json)
 
@@ -168,4 +176,4 @@ Reproduce the [historical migration](evidence/public/archive.md) with two indepe
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The historical release record describes an earlier build. For current file hashes use the [walkthrough manifest](deployments/walkthrough.json).

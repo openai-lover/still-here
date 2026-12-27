@@ -1,53 +1,63 @@
-# Still Here | Before migration
+# Still Here
 
-00:00:00  Twenty wallets qualified last round in this synthetic example.
+**00:00 · Could a badge identify you?**  
+Twenty wallets qualify each time. What if only one belongs to both groups?  
+_Synthetic wallets_
 
-00:00:04  Twenty qualify again. Is it safe to renew the badge?
+**00:09 · One wallet stands out**  
+Renewing a public badge could reveal that wallet. We pause the whole group.  
+_Synthetic wallets_
 
-00:00:08  A visible badge links the same chat account across both rounds.
+**00:18 · A different group**  
+In this separate group, twenty wallets return. A member can now request a proof.  
+_Synthetic wallets_
 
-00:00:13  If that member kept one wallet, only one candidate fits both.
+**00:27 · One badge renewed**  
+A member of that second group renewed a test badge. The first group stayed paused.  
+_Local test result_
 
-00:00:18  Still Here pauses the whole batch before anyone requests a proof.
+**00:36 · Before anyone asks**  
+We check the overlap before asking anyone to prove they own a wallet.  
+_Local policy_
 
-00:00:23  No member has to identify their wallet to the room.
+**00:45 · Take away the cutoff**  
+Keep every balance the same. Remove the OpenFour event, and both groups wait.  
+_Missing event test_
 
-00:00:27  Now look at a separate group with twenty wallets in common.
+**00:54 · Restore the event**  
+OpenFour tells us when trading moved. That gives early holders a common cutoff.  
+_Historical record_
 
-00:00:32  The second group can renew while the first remains paused.
+**01:03 · Three possible outcomes**  
+The browser checks three cases. Only one qualifies for a proof request.  
+_Local verification_
 
-00:00:37  A real Semaphore proof extended one test role in our local run.
+**01:12 · Follow the vault**  
+In the saved chain history, the vault’s share fell to zero after migration.  
+_BSC archive_
 
-00:00:42  Its expiry moved from tick one sixty to tick two hundred.
+**01:21 · Who held early?**  
+We use balances just before the move. Anyone buying during it is too late.  
+_Eligibility rule_
 
-00:00:47  We checked the OpenFour vault at three real blocks.
+**01:30 · A proof tied to a session**  
+A Semaphore proof renewed one test role. Reusing that proof failed.  
+_Local Semaphore test_
 
-00:00:52  Its share fell from about twenty-one percent to zero after migration.
+**01:39 · What others might learn**  
+A badge can link two rounds even when the chat never displays a wallet address.  
+_Synthetic wallets_
 
-00:00:58  Our test role renewed once. The simulated chat rejected a replay.
+**01:48 · Look for the overlap**  
+If a member kept the same wallet, only one candidate fits both rounds.  
+_Synthetic wallets_
 
-00:01:05  Keep those balances and remove just the OpenFour migration event.
+**01:57 · Twenty is a policy**  
+Timing or collusion can still reveal a link, even in a larger group.  
+_Synthetic wallets_
 
-00:01:11  Even the independent group must wait without that cutoff.
+**02:06 · Compare two groups**  
+Choose Replay renewal, then remove the OpenFour event and see who has to wait.  
+_Interactive demo_
 
-00:01:17  Restore the event and the independent group qualifies again.
-
-00:01:22  The issuer checked wallet signatures across two test rounds.
-
-00:01:27  The role service checked a proof bound to one chat session.
-
-00:01:32  Reusing it in another session failed in the local test.
-
-00:01:37  You can verify the group proof with the command shown here.
-
-00:01:42  Twenty is a policy choice. It cannot guarantee anonymity.
-
-00:01:48  Timing and collusion between operators can still reveal a member.
-
-00:01:54  Two snapshots alone cannot prove that someone held continuously.
-
-00:01:59  A badge can look private today and identify someone tomorrow.
-
-00:02:05  Watch the two lists align around a single shared wallet.
-
-00:02:10  Try Replay renewal, then remove the OpenFour event yourself.
+[Try the app](https://still-here-kyuminkim.vercel.app/)

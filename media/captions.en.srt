@@ -1,129 +1,74 @@
 1
-00:00:00,000 --> 00:00:04,000
-Twenty wallets qualified last
-round in this synthetic example.
+00:00:00,180 --> 00:00:08,840
+Twenty wallets qualify each time.
+What if only one belongs to both groups?
 
 2
-00:00:04,000 --> 00:00:08,000
-Twenty qualify again. Is
-it safe to renew the badge?
+00:00:09,180 --> 00:00:17,840
+Renewing a public badge could reveal
+that wallet. We pause the whole group.
 
 3
-00:00:08,000 --> 00:00:13,000
-A visible badge links the same
-chat account across both rounds.
+00:00:18,180 --> 00:00:26,840
+In this separate group, twenty wallets
+return. A member can now request a proof.
 
 4
-00:00:13,000 --> 00:00:18,000
-If that member kept one wallet,
-only one candidate fits both.
+00:00:27,180 --> 00:00:35,840
+A member of that second group renewed a
+test badge. The first group stayed paused.
 
 5
-00:00:18,000 --> 00:00:23,000
-Still Here pauses the whole batch
-before anyone requests a proof.
+00:00:36,180 --> 00:00:44,840
+We check the overlap before asking
+anyone to prove they own a wallet.
 
 6
-00:00:23,000 --> 00:00:27,000
-No member has to identify
-their wallet to the room.
+00:00:45,180 --> 00:00:53,840
+Keep every balance the same. Remove
+the OpenFour event, and both groups wait.
 
 7
-00:00:27,000 --> 00:00:32,000
-Now look at a separate group
-with twenty wallets in common.
+00:00:54,180 --> 00:01:02,840
+OpenFour tells us when trading moved.
+That gives early holders a common cutoff.
 
 8
-00:00:32,000 --> 00:00:37,000
-The second group can renew
-while the first remains paused.
+00:01:03,180 --> 00:01:11,840
+The browser checks three cases.
+Only one qualifies for a proof request.
 
 9
-00:00:37,000 --> 00:00:42,000
-A real Semaphore proof extended
-one test role in our local run.
+00:01:12,180 --> 00:01:20,840
+In the saved chain history, the vault’s
+share fell to zero after migration.
 
 10
-00:00:42,000 --> 00:00:47,000
-Its expiry moved from tick
-one sixty to tick two hundred.
+00:01:21,180 --> 00:01:29,840
+We use balances just before the move.
+Anyone buying during it is too late.
 
 11
-00:00:47,120 --> 00:00:52,550
-We checked the OpenFour
-vault at three real blocks.
+00:01:30,180 --> 00:01:38,840
+A Semaphore proof renewed one test role.
+Reusing that proof failed.
 
 12
-00:00:52,820 --> 00:00:58,450
-Its share fell from about twenty-one
-percent to zero after migration.
+00:01:39,180 --> 00:01:47,840
+A badge can link two rounds even when
+the chat never displays a wallet address.
 
 13
-00:00:58,720 --> 00:01:04,850
-Our test role renewed once. The
-simulated chat rejected a replay.
+00:01:48,180 --> 00:01:56,840
+If a member kept the same wallet,
+only one candidate fits both rounds.
 
 14
-00:01:05,000 --> 00:01:11,000
-Keep those balances and remove
-just the OpenFour migration event.
+00:01:57,180 --> 00:02:05,840
+Timing or collusion can still reveal
+a link, even in a larger group.
 
 15
-00:01:11,000 --> 00:01:17,000
-Even the independent group
-must wait without that cutoff.
-
-16
-00:01:17,000 --> 00:01:22,000
-Restore the event and the
-independent group qualifies again.
-
-17
-00:01:22,000 --> 00:01:27,000
-The issuer checked wallet
-signatures across two test rounds.
-
-18
-00:01:27,000 --> 00:01:32,000
-The role service checked a
-proof bound to one chat session.
-
-19
-00:01:32,000 --> 00:01:37,000
-Reusing it in another session
-failed in the local test.
-
-20
-00:01:37,000 --> 00:01:42,000
-You can verify the group proof
-with the command shown here.
-
-21
-00:01:42,000 --> 00:01:48,000
-Twenty is a policy choice. It
-cannot guarantee anonymity.
-
-22
-00:01:48,000 --> 00:01:54,000
-Timing and collusion between
-operators can still reveal a member.
-
-23
-00:01:54,000 --> 00:01:59,000
-Two snapshots alone cannot prove
-that someone held continuously.
-
-24
-00:01:59,000 --> 00:02:05,000
-A badge can look private today
-and identify someone tomorrow.
-
-25
-00:02:05,000 --> 00:02:10,000
-Watch the two lists align
-around a single shared wallet.
-
-26
-00:02:10,000 --> 00:02:15,000
-Try Replay renewal, then remove
-the OpenFour event yourself.
+00:02:06,180 --> 00:02:14,840
+Choose Replay renewal, then remove the
+OpenFour event and see who has to wait.

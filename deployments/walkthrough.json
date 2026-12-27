@@ -1,13 +1,13 @@
 {
-  "previousRevision": "42c2d195cced3bb4d960fbc63d58bc3a00439419",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "2023f10d75e04ded5974f2d91e07531b16ae326c",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 17,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "78a4bcc3648131e3fd8b49a4872f3be4c491f38ed46f9b3b5290d27a9e200db7",
-    "media/pitch.mp4": "9210fb47fb26c5e8a48dd39eb222e8c797c8a698e57611f2871d26f4969f868f",
-    "media/captions.en.srt": "d81fabafb1ed7802e4ec89624e9b0743637288d281f2b68a7a1c9320b9eabf40",
-    "media/thumbnail.png": "7b8e6a9628b948f33e065a1191b7ccd7511fb0346dd76446136fec9aa771048c"
+    "media/pitch.mp4": "6fdf4b7b68bb67a19279538295f14640f39e696aa32ee63fc6625d2fc4461264",
+    "media/captions.en.srt": "6e09f085e1c10101da97bff00f2fa9eae35a0ad3cf52c95bf72419974d2e8a3d",
+    "media/thumbnail.png": "54bdb1c187397f2284139394b60d0617a6c8cf59e5cff1785af3b985263667ae"
   },
   "assets": {
     "assets/index-DrERxeeR.js": "32e0c8116794eb4931f5bc153099535cccda2a1bbcd6f79202e626163c9633d4",
@@ -19,12 +19,10 @@
   },
   "duration": 135,
   "verification": {
-    "start": 46.75,
-    "end": 65,
-    "measuredClickMs": 237,
-    "text": "BSC 56 · Saved migration at block 126584519\n\nBefore · −1\n21.04%\nin vault · phase 1\n+600 blocks\n0%\nin vault · phase 3\n+1,200 blocks\n0%\nin vault · phase 3\nWho gets asked for proof?\nOne in common\n0\nproof requests\nBatch paused\nAll 20 in common\n1\nproof request\nProof verified\nSame 20, no event\n0\nproof requests\nCutoff unknown\n\nMock chat · 1 renewal · replay blocked · expired at +100\n\nSaved vault reads and 3,798 archived transfers. Synthetic members and holdings. One saved proof checked locally. No chat connected.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",

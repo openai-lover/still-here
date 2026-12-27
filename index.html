@@ -1,23 +1,26 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#151539"><title>Still Here · Before migration</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#151539"><title>Still Here · Before migration</title><link rel="icon" href="/mark.svg" type="image/svg+xml"></head>
 <body>
 
 <header><div class="brand"><svg aria-hidden="true" viewBox="0 0 46 38"><g fill="none" stroke-width="4"><circle cx="16" cy="19" r="13" stroke="#c6baff"/><circle cx="30" cy="19" r="13" stroke="#8bebd4"/></g></svg>Still Here</div><span class="role">Four.meme</span><button data-verify-now>Verify migration</button></header>
 <main>
 <h1>Can a badge give you away?</h1>
-<p class="source">OpenFour cutoff · 39 synthetic wallets</p>
+<p class="source">OpenFour tells us when a token moved so we can check who held it early.</p>
 <section class="board" aria-label="Roster comparison">
-  <article class="sheet past"><div>Last round <strong>20</strong></div><div class="grid" aria-hidden="true"></div></article>
+  <div class="rounds"><article class="sheet past"><div>Last round <strong>20</strong></div><div class="grid" aria-hidden="true"></div></article>
   <article class="sheet now"><div>This round <strong>20</strong></div><div class="grid" aria-hidden="true"></div></article>
   <button class="intersect" aria-label="Compare the two rounds"><span>→</span><span>←</span></button>
-  <aside id="count"><b></b><span></span></aside>
+  <aside id="count"><b></b><span></span></aside></div>
+  <div class="other" aria-hidden="true"><div class="group-dots"></div><strong></strong></div>
+  <div class="captions"><div><b>Original group</b><span id="first-group"></span></div><div><b>Separate group</b><span id="second-group"></span></div></div>
 </section>
 <section class="result" aria-live="polite">
 <h2 id="title"></h2><p id="detail"></p>
 </section>
-<nav><button data-run>Replay renewal</button><button data-next>Next step</button><button data-restart>Restart</button></nav>
-<details data-tools><summary>Migration policy &amp; evidence</summary><div class="control"><div><h3></h3><p></p></div><button data-fault>Remove OpenFour event</button></div>
+<nav data-transport aria-label="Badge controls"><button data-run>Replay renewal</button><button data-next>Next step</button><button data-restart aria-label="Start over" title="Start over"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 10a8 8 0 1 1 1.8 7M5 4v6h6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Start over</button></nav>
+<p class="disclosure">Synthetic wallets · No chat connected</p>
+<details data-tools><summary>Policy and evidence</summary><div class="control"><div><h3></h3><p></p></div><button data-fault>Remove OpenFour event</button></div>
 <p class="note">The 20-wallet minimum is our policy. Timing and collusion still matter.</p>
 <button data-evidence>Inspect evidence</button></details>
 </main>

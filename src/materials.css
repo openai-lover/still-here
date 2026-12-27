@@ -1,0 +1,4 @@
+/* The two illuminated sides correspond to the two wallet groups. */
+:root{background-color:#05091b}
+body{background-image:radial-gradient(ellipse at 34% 43%,#522fad43,transparent 36%),radial-gradient(ellipse at 66% 43%,#2a857a30,transparent 39%),linear-gradient(#080a2033,#0d0a1c20),url('/light.webp');background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+@media(max-width:560px){body{background-size:100% 100%,100% 100%,100% 100%,132% 100%}}

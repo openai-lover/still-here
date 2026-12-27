@@ -2,9 +2,10 @@
 
 ## Interactive edition
 
-Compare the two groups of wallets, then verify the migration. The groups are synthetic and the migration record is a historical BSC observation.
+Bring the badge groups together to see why a lone returning wallet can give someone away. The wallets are synthetic. Verify migration checks a historical BSC observation.
 
 [Open the updated app](https://still-here-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 
 ## Current browser check
 

@@ -1,19 +1,21 @@
 {
-  "previousRevision": "055d7888ac0725ee10b5324723bf65a7fb2820b7",
-  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "6f0945ecea850b1a98a8c6ed907f8725ae7b78bc",
+  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 17,
   "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "b9e6d58bbac4cb0b0b15ef3f97cc6954062d9888e6f9c4ba0a29950c46f80581",
+    "deployments/web.tar.gz": "7fb2b292c72abf5b37ff4a28fb8098c8dbe85836ccbf0951c46e1caab8d0ccff",
     "media/pitch.mp4": "9210fb47fb26c5e8a48dd39eb222e8c797c8a698e57611f2871d26f4969f868f",
     "media/captions.en.srt": "d81fabafb1ed7802e4ec89624e9b0743637288d281f2b68a7a1c9320b9eabf40",
     "media/thumbnail.png": "7b8e6a9628b948f33e065a1191b7ccd7511fb0346dd76446136fec9aa771048c"
   },
   "assets": {
-    "assets/index-CnkbEjpv.js": "293cf7348508b6846065b2ddd1a8a61fa7da0cc10b85d8bacbea244832fb02e7",
-    "assets/index-CoWueMOF.css": "ed36bddf93cbe75f1540f5fad02542f7662b7d0c91558ab3635ad042eccbad35",
-    "assets/recheck-CH8Zc-rC.js": "0171821530747993d4a40e30b9e3946ea421a905f7ace311908f08ae22b3e586",
-    "index.html": "41a02b8d8d24e4084d829a3ea0c63a6a50c7acf6d2d7cb582fbd74555270b5dc"
+    "assets/index-DCeia_7m.js": "dd3f19ddb37216fef885e576dae5ec6c48fff932ee8747a7f71befe464d3f0ef",
+    "assets/index-QmNx3UGJ.css": "6991d83fa0c561f8c39c602ad98dae0923f80bda4f60d5ba2a81aff60998d798",
+    "assets/recheck-B-g6coR7.js": "949f0f1ac86a2ace02f3851f6358ce2007f2b4182cb4dc108120d551aba8de4a",
+    "index.html": "5d5b353a6c99acc301bba0aafa0a4ca22a56fc9c019f75cb302c6bc5be607b9b",
+    "light.webp": "c7a59a1454ecee7de1ec4e469ef310ce6c9f8309b6f0de65bb4264717a820aaa",
+    "mark.svg": "9b8747bd53c5dfac28c7e099aab763a8fd12f6fd5100703388c59ea8b42eb61b"
   },
   "duration": 135,
   "verification": {
